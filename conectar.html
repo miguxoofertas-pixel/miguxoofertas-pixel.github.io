@@ -58,6 +58,8 @@ footer{max-width:1080px;margin:0 auto;padding:8px 16px 40px;font-size:13px;color
 </svg><b>miguxo</b></a></div></header>
 <div class="selo">📢 Publi · link de afiliado. Eu ganho uma comissão se você comprar pelo link, e você não paga nada a mais. Preço e estoque podem mudar a qualquer momento.</div>
 <div class="texto"><h1>Quase lá ✓</h1>
-<p>Copie o <b>endereço inteiro</b> desta página (a barra lá em cima do navegador) e cole no painel do Miguxo, no campo "Endereço de volta".</p>
-<p>Esta página não lê nem guarda nada: o código só serve no painel, e vale por poucos minutos.</p></div>
+<p id="volta">Voltando para o painel do Miguxo…</p>
+<p>Se não voltar sozinho, copie o <b>endereço inteiro</b> desta página (a barra lá em cima do navegador) e cole no painel, no campo "Endereço de volta".</p>
+<p>Esta página não guarda nada: o código só serve no painel, e vale por poucos minutos.</p></div>
+<script>(function(){var q=location.search;if(/[?&]code=/.test(q)&&/[?&]state=/.test(q)){location.replace('http://127.0.0.1:4240/api/tiktok/volta'+q);}else{document.getElementById('volta').textContent='';}})();</script>
 <footer><span>Miguxo · conferi pra você</span><a href="privacidade.html">Termos e privacidade</a></footer></body></html>
