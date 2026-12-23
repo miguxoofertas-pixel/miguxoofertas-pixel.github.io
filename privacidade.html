@@ -66,6 +66,11 @@ footer{max-width:1080px;margin:0 auto;padding:8px 16px 40px;font-size:13px;color
 <p><b>No TikTok (@miguxo91)</b></p>
 <p>• O Miguxo Estúdio, ferramenta interna deste projeto, publica os vídeos do Miguxo apenas na conta do próprio Miguxo no TikTok, usando as ferramentas oficiais do TikTok (Login Kit e Content Posting API), com autorização do dono da conta.</p>
 <p>• Do TikTok guardamos só o necessário para publicar: o identificador da conta, o nome de exibição e as chaves de acesso, no computador do Miguxo. Não acessamos dados de outras pessoas, seguidores ou mensagens. A autorização pode ser revogada a qualquer momento nas configurações do TikTok.</p>
+<p id="cookies"><b>Cookies nas páginas dos grupos do WhatsApp</b></p>
+<p>• Nas páginas dos grupos (grupos.html e grupos/…), se você tocar em <b>Aceitar</b> no aviso de cookies, carregamos o <b>Pixel da Meta</b> (empresa dona do Facebook e do Instagram). Ele registra que você abriu a página e se tocou no botão de entrar no grupo, para sabermos se o anúncio funcionou e mostrá-lo a pessoas parecidas. A Meta liga isso à sua conta dela, se você tiver uma, conforme a política de privacidade da Meta.</p>
+<p>• Não enviamos seu nome, e-mail nem telefone. Sem o seu "Aceitar", o Pixel não carrega e nada é enviado à Meta. O site do Miguxo não guarda esses dados: eles ficam com a Meta, inclusive fora do Brasil.</p>
+<p>• Base legal: o seu consentimento (LGPD art. 7º, I). A escolha fica salva só no seu navegador e você pode mudar quando quiser: <button type="button" id="mudaCk">Mudar minha escolha de cookies</button> <span id="ckOk"></span></p>
+<script>document.getElementById('mudaCk').onclick=function(){try{localStorage.removeItem('miguxo-cookies')}catch(e){}document.getElementById('ckOk').textContent='Pronto: o aviso volta a aparecer na próxima visita às páginas dos grupos, e o Pixel não carrega até você aceitar de novo.'};</script>
 <p><b>Dados das lojas</b></p>
 <p>• Os preços e dados de produtos vêm das ferramentas oficiais dos programas de afiliados (Shopee, Mercado Livre e Amazon). Só lemos informações públicas de produtos e ofertas: não acessamos contas, compras nem dados pessoais de compradores ou vendedores, e não vendemos nada diretamente.</p></div>
 <footer><span>Miguxo · conferi pra você</span><a href="privacidade.html">Termos e privacidade</a></footer></body></html>
