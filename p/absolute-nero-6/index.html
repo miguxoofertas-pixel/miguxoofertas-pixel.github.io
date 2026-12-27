@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Absolute Nero 6 aro 29 · Miguxo</title>
+<meta name="description" content="Mountain bike Absolute Nero 6, aro 29, câmbio traseiro Shimano Deore de 12 velocidades e freio a disco hidráulico.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#17222b">
+<link rel="icon" href="../../icone.png">
+<link rel="preload" as="image" href="arquivos/trilha.webp">
+<style>
+@font-face{font-family:"Barlow Condensed";font-weight:700;src:url(arquivos/BarlowCondensed-Bold.ttf);font-display:swap}
+@font-face{font-family:Barlow;font-weight:400;src:url(arquivos/Barlow-Regular.ttf);font-display:swap}
+@font-face{font-family:Barlow;font-weight:600;src:url(arquivos/Barlow-SemiBold.ttf);font-display:swap}
+:root{color-scheme:light;--aco:#17222b;--aco2:#24343f;--terra:#a3431d;--lima:#c9ee3a;--nevoa:#dfe6ea}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--aco);font:400 17px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+img{max-width:100%;display:block}
+h1,h2{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:.98;margin:0;text-wrap:balance}
+h1{font-size:clamp(42px,12vw,46px)}h1 span{display:block}
+@media(min-width:820px){h1{font-size:clamp(54px,6.4vw,92px)}}
+h2{font-size:clamp(36px,8.5vw,60px)}
+p{margin:0}
+.faixa{padding:clamp(48px,9vw,104px) max(5vw,18px)}
+.meio{max-width:1120px;margin:0 auto}
+.publi{background:var(--aco);color:var(--nevoa);font-size:13px;line-height:1.35;padding:8px max(5vw,18px);text-align:center}
+
+/* topo */
+.topo{background:var(--aco);color:#fff;display:grid}
+.topo figure{margin:0;position:relative;height:min(36svh,440px);overflow:hidden}
+.topo img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.topo figcaption,.cena figcaption{position:absolute;right:10px;bottom:10px;background:rgba(15,22,28,.78);color:#fff;font-size:13px;line-height:1.2;padding:5px 9px;border-radius:6px}
+.topo .txt{padding:24px max(5vw,18px) 34px;display:grid;gap:14px;align-content:center}
+.topo .sub{color:var(--nevoa);max-width:34em}
+.preco{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.preco b{font:700 46px/1 "Barlow Condensed","Arial Narrow",sans-serif}
+.preco span{font-size:15px}
+.comprar{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 28px;border-radius:12px;background:var(--lima);color:#141c08;font-weight:600;font-size:19px;text-decoration:none;text-align:center;transition:transform .15s}
+.comprar:active{transform:scale(.98)}
+.direct{display:inline-flex;align-items:center;min-height:44px;color:inherit;font-weight:600;text-underline-offset:4px}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--terra);outline-offset:3px}
+@media(min-width:820px){
+ .topo{grid-template-columns:1.1fr 1fr;min-height:min(86svh,820px)}
+ .topo figure{order:2;height:auto}.topo figure img{position:absolute;inset:0}
+ .topo .txt{padding-block:56px;padding-left:max(5vw,calc((100vw - 1120px)/2));padding-right:48px;gap:20px;justify-items:start}
+}
+
+/* com o aviso de cookies aberto, o botão de comprar precisa continuar à vista */
+@media(max-width:819px){.ck-aberto .topo figure{height:21svh}.ck-aberto .topo img{object-position:50% 40%}.ck-aberto .topo .txt{padding-top:14px;gap:9px}}
+
+/* toque na bike */
+.palco{position:relative;margin:26px auto 0;max-width:860px;aspect-ratio:5/4;overflow:hidden;background:#fdfdfd}
+.lente{position:absolute;inset:0;transition:transform .7s cubic-bezier(.2,.7,.2,1);transform-origin:50% 50%}
+.lente img{width:100%;height:100%;object-fit:contain}
+.pt{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;border:0;background:none;cursor:pointer;padding:0;transition:opacity .3s}
+.pt::before{content:"";position:absolute;inset:10px;border-radius:50%;background:var(--terra);border:4px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.4)}
+.pt::after{content:"";position:absolute;inset:10px;border-radius:50%;border:2px solid var(--terra);animation:onda 2.2s ease-out infinite}
+.zoom .pt{opacity:0;pointer-events:none}
+@keyframes onda{to{transform:scale(1.9);opacity:0}}
+.partes{display:flex;gap:8px;overflow-x:auto;padding:16px 2px;scrollbar-width:none;max-width:860px;margin:0 auto}
+.partes button{flex:none;min-height:44px;padding:8px 16px;border-radius:99px;border:1.5px solid #9aa8b1;background:#fff;color:var(--aco);font:600 16px Barlow,sans-serif;cursor:pointer}
+.partes button[aria-pressed=true]{background:var(--aco);border-color:var(--aco);color:#fff}
+.det{max-width:860px;margin:0 auto;min-height:138px}
+.det b{display:block;font:700 28px/1.1 "Barlow Condensed","Arial Narrow",sans-serif;margin-bottom:6px}
+.det p{max-width:36em}
+
+/* cena larga */
+.cena{margin:0;position:relative;background:var(--terra);color:#fff;display:grid}
+.cena img{width:100%;height:min(66svh,560px);object-fit:cover;object-position:50% 70%}
+.cena .txt{padding:36px max(5vw,18px) 48px;display:grid;gap:14px;align-content:center}
+.cena p{max-width:32em;font-size:19px}
+.cena .foto{position:relative}
+@media(min-width:820px){.cena{grid-template-columns:1fr 1fr}.cena img{height:100%;max-height:720px}.cena .txt{padding-left:56px;padding-right:max(5vw,calc((100vw - 1120px)/2))}}
+
+/* tamanho */
+.tam{background:var(--nevoa)}
+.tam .meio{display:grid;gap:24px}
+.tam .intro{display:grid;gap:12px;max-width:34em}
+.regua{background:#fff;border-radius:18px;padding:22px 14px;display:grid;gap:12px}
+.alt{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:0 6px}
+.alt label{font-weight:600}
+.alt output{font:700 46px/1 "Barlow Condensed","Arial Narrow",sans-serif}
+input[type=range]{width:100%;height:44px;accent-color:var(--terra);margin:0;cursor:pointer}
+.quadros{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;list-style:none;margin:0;padding:0}
+.quadros button{width:100%;border:0;border-radius:12px;background:#eef2f4;color:#43525b;font:400 14px/1.25 Barlow,sans-serif;padding:10px 2px 12px;cursor:pointer;display:grid;gap:4px;justify-items:center;transition:background .25s,color .25s}
+.quadros .fig{height:clamp(130px,34vw,210px);display:flex;align-items:flex-end}
+.quadros svg{width:auto;fill:currentColor;stroke:currentColor;opacity:.55;transition:opacity .25s}
+.quadros b{font:700 clamp(26px,7vw,36px)/1 "Barlow Condensed","Arial Narrow",sans-serif}
+.quadros .sim button{background:var(--terra);color:#fff}.quadros .sim svg{opacity:1}
+#diz{padding:0 6px;min-height:3em}
+.pe{display:grid;gap:8px;max-width:46em}
+.nota{font-size:15px;color:#43525b}
+@media(min-width:820px){.regua{padding:30px 34px;gap:16px}.quadros{gap:12px}.quadros button{font-size:16px}}
+
+/* compra */
+.compra .meio{display:grid;gap:34px}
+.fatos{list-style:none;margin:0;padding:0;display:grid}
+.fatos li{display:grid;grid-template-columns:8.2em 1fr;gap:14px;padding:14px 0;border-bottom:1px solid #cfd8dd}
+.fatos b{font-weight:600}
+.caixa{display:grid;gap:14px;align-content:start;justify-items:start}
+@media(min-width:820px){.compra .meio{grid-template-columns:1fr 1fr;gap:64px}}
+@media(max-width:380px){.fatos li{grid-template-columns:1fr;gap:2px}}
+
+/* antes de comprar */
+.duvidas{background:var(--aco);color:#fff}
+.duvidas .meio{max-width:820px}
+details{border-bottom:1px solid #4a5c68}
+summary{cursor:pointer;font-weight:600;font-size:19px;padding:18px 34px 18px 0;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:12px;font-size:28px;line-height:1.2;color:var(--lima)}
+details[open] summary::after{content:"–"}
+details p{padding:0 0 20px;color:var(--nevoa);max-width:40em}
+.duvidas h2{margin-bottom:18px}
+
+/* grupo */
+.grupo .meio{display:grid;gap:18px;max-width:900px}
+.vit{list-style:none;margin:6px 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.vit li{display:grid;gap:6px;align-content:start}
+.vit img{width:100%;height:120px;object-fit:contain}
+.vit span{font-size:15px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.vit b{font-weight:600}
+@media(min-width:700px){.vit{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.entrar{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;border-radius:12px;background:#0b7a43;color:#fff;font-weight:600;text-decoration:none;justify-self:start}
+footer{background:#eef2f4;font-size:14px;line-height:1.5;padding:28px max(5vw,18px);color:#3d4b54}
+footer .meio{display:grid;gap:10px}
+footer a{color:inherit}
+
+/* barra de compra */
+.fixo{position:fixed;left:0;right:0;bottom:0;z-index:9;background:var(--aco);color:#fff;padding:10px max(4vw,14px) calc(10px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;justify-content:center;gap:16px;transform:translateY(110%);transition:transform .3s}
+.fixo.ver{transform:none}
+.fixo div{line-height:1.15}.fixo b{font:700 27px/1 "Barlow Condensed","Arial Narrow",sans-serif;display:block;white-space:nowrap}.fixo small{font-size:13px;color:var(--nevoa);white-space:nowrap}
+.fixo .comprar{min-height:50px;padding:8px 20px;font-size:17px;flex:1;max-width:340px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="publi">📢 Publi: link de afiliado. Se você comprar, o Miguxo ganha uma comissão e você não paga nada a mais.</div>
+
+<header class="topo">
+<figure><img src="arquivos/trilha.webp" alt="Absolute Nero 6 parada numa estrada de terra, ao lado de uma cerca" width="756" height="1344" fetchpriority="high"><figcaption>Cenas ilustrativas feitas com IA</figcaption></figure>
+<div class="txt">
+<h1><span>O asfalto acaba.</span> <span>Você continua.</span></h1>
+<p class="sub">Absolute Nero 6: mountain bike aro 29, câmbio traseiro Shimano Deore de 12 velocidades e freio a disco hidráulico.</p>
+<div class="preco"><b>R$ 2.430</b><span>preço de 27/12, pode mudar</span></div>
+<a class="comprar" id="cta" href="https://meli.la/1eyproz" target="_blank" rel="sponsored nofollow noopener">Ver no Mercado Livre</a>
+</div>
+</header>
+
+<main>
+<section class="faixa" style="padding-bottom:40px">
+<div class="meio">
+<h2>Toque na bike e veja de perto</h2>
+<div class="palco" id="palco">
+<div class="lente" id="lente"><img src="arquivos/bike.webp" alt="Foto da Absolute Nero 6 cinza e preta, vista de lado" width="1200" height="960"></div>
+</div>
+<div class="partes" id="partes" role="group" aria-label="Partes da bike"></div>
+<div class="det" id="det" aria-live="polite"><b>Doze marchas atrás, uma coroa na frente</b><p>Um comando só para trocar. O câmbio traseiro é o Shimano Deore M6100, e o cassete 11-50 tem marcha bem leve para subida.</p></div>
+</div>
+</section>
+
+<section class="cena">
+<div class="foto"><img src="arquivos/fim-de-tarde.webp" alt="A bike encostada numa cerca no fim da tarde" width="756" height="1344" loading="lazy"><figcaption>Cenas ilustrativas feitas com IA</figcaption></div>
+<div class="txt">
+<h2>Aquela estrada de terra que você sempre quis ver onde dava</h2>
+<p>Pedra, areia, subida comprida. Uma mountain bike muda o que cabe no seu sábado: em vez de voltar quando o asfalto termina, é ali que o passeio começa.</p>
+</div>
+</section>
+
+<section class="faixa tam" id="tamanho">
+<div class="meio">
+<div class="intro">
+<h2>Qual quadro é o seu?</h2>
+<p>Arraste até a sua altura. As faixas são do guia oficial da Absolute.</p>
+</div>
+<div class="regua">
+<div class="alt"><label for="alt">Sua altura</label><output id="altv" for="alt">1,70 m</output></div>
+<input type="range" id="alt" min="140" max="200" value="170" step="1">
+<ol class="quadros" id="quadros"></ol>
+<p id="diz" aria-live="polite"><b>Indicado para a sua altura: 17 (M).</b> <span></span></p>
+</div>
+<div class="pe">
+<p class="nota">Fonte: <a href="https://absolutebikes.com.br/wp-content/uploads/2025/10/Guia_referencia_tamanho_bike_absolute.pdf" target="_blank" rel="noopener">guia de tamanhos da Absolute</a>, tabela geral da marca. No guia, o XS é 13,8 e o M é 17,5; no anúncio aparecem como 13,5 e 17. É uma referência: braço, perna e jeito de pedalar mudam o ajuste, então confirme com a loja.</p>
+<a class="direct" href="https://ig.me/m/miguxooferta" target="_blank" rel="noopener">Ficou em dúvida? Chame no Direct</a>
+</div>
+</div>
+</section>
+
+<section class="faixa compra">
+<div class="meio">
+<div class="caixa">
+<h2>Quem vende e como chega</h2>
+<p>A compra, o pagamento e a entrega são direto no Mercado Livre, na loja oficial BIKEWAY.</p>
+<div class="preco"><b>R$ 2.430</b><span>preço de 27/12, pode mudar</span></div>
+<a class="comprar" href="https://meli.la/1eyproz" target="_blank" rel="sponsored nofollow noopener">Ver no Mercado Livre</a>
+<p class="nota">O link abre a vitrine do Miguxo no Mercado Livre. Lá, toque em “Ir para produto” e escolha a cor e o tamanho.</p>
+</div>
+<ul class="fatos">
+<li><b>Loja</b><span>BIKEWAY, loja oficial, MercadoLíder Platinum</span></li>
+<li><b>Avaliação</b><span>4,9 de 5, com 46 avaliações, lida em 26/12</span></li>
+<li><b>Tamanhos</b><span>13,5, 15, 17, 19 e 21, no cinza e preto da foto</span></li>
+<li><b>Montagem</b><span>Vem pré-montada, com a roda alinhada e o freio sangrado. Falta montar algumas peças e regular em oficina</span></li>
+<li><b>Garantia</b><span>3 meses, defeito de fabricação, para o primeiro dono</span></li>
+<li><b>Devolução</b><span>Grátis até 30 dias depois de receber</span></li>
+<li><b>Frete</b><span>Coloque seu CEP na loja para ver valor e prazo</span></li>
+</ul>
+</div>
+</section>
+
+<section class="faixa duvidas">
+<div class="meio">
+<h2>O que um amigo te contaria antes</h2>
+<details open><summary>É toda Shimano?</summary><p>Não. O câmbio traseiro é Shimano Deore M6100. O passador, o cassete, o pedivela e os freios são da própria Absolute.</p></details>
+<details><summary>Serve para quem está começando?</summary><p>Serve. Um comprador descreveu como uma boa bike de entrada. Some ao orçamento um capacete e a regulagem numa oficina.</p></details>
+<details><summary>Quanto pesa e quanto aguenta?</summary><p>A ficha diz 13 kg; a loja respondeu a um comprador que fica perto de 14 kg no quadro 17. O peso máximo suportado é de 130 kg.</p></details>
+<details><summary>Vem com o quê?</summary><p>Vem com pedal plataforma comum de brinde. Não tem pezinho. Os pneus podem ser Kenda, Levorin ou Zapper, conforme a opção do anúncio.</p></details>
+<details><summary>Dá para parcelar?</summary><p>Dá, pelo Mercado Livre. As condições e os juros aparecem na página do produto: confira o total antes de fechar.</p></details>
+</div>
+</section>
+
+<section class="faixa grupo">
+<div class="meio">
+<h2>Ainda está pesquisando?</h2>
+<p>Entre no grupo Bike do Miguxo no WhatsApp. É grátis e só o Miguxo posta: bike, peça e roupa de pedal, com foto e preço conferido. Isto foi para o grupo nos últimos dias:</p>
+<ul class="vit"><li><img src="https://http2.mlstatic.com/D_NQ_NP_2X_602831-MLA99521930898_122025-F.webp" alt="" loading="lazy" width="96" height="96"><span>Bicicleta Gravel Sense Versa Gr Comp 2025 Shimano Sora 18v Cor Azul Tamanho Do Quadro 52</span><b>R$ 5.425,64</b></li><li><img src="https://http2.mlstatic.com/D_NQ_NP_2X_767477-MLA99442037206_112025-F.webp" alt="" loading="lazy" width="96" height="96"><span>Bicicleta Swift Carbon Enduravox Pro Disc cor cinza/preto tamanho do quadro 54cm</span><b>R$ 6.232,20</b></li><li><img src="https://cf.shopee.com.br/file/br-11134207-820l7-mojq147ic8hy25" alt="" loading="lazy" width="96" height="96"><span>Bermuda Térmica Long Leg Sem Costura Masculina Esportiva Compressão Microfibra Ciclismo Bike Corrida</span><b>R$ 29,90</b></li><li><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-lm7kyyxz0c1ied" alt="" loading="lazy" width="96" height="96"><span>Bermuda Short de Ciclismo Masculina Forro Gel Alta Densidade com Bolso Short Ciclistas Bike MTB</span><b>R$ 63,60</b></li></ul>
+<p class="nota">Preços do dia em que foram para o grupo.</p>
+<a class="zap entrar" href="https://chat.whatsapp.com/Di7roR7D1TDJrg9kOMKind" target="_blank" rel="noopener">Entrar no grupo Bike</a>
+</div>
+</section>
+</main>
+
+<footer><div class="meio">
+<p>Página de divulgação feita pelo Miguxo, que é independente: não representa a Absolute, a BIKEWAY, a Shimano nem o Mercado Livre. Os dados vêm do anúncio da loja, lido em 26/12/2026. Preço, estoque e condições são da loja e podem mudar.</p>
+<p>Duas fotos desta página são cenas ilustrativas feitas com IA. A foto com fundo branco é a do anúncio.</p>
+<p><a href="../atendimento/">Já comprou? Conte como foi ou peça ajuda</a></p>
+<p><a href="../../privacidade.html">Termos e privacidade</a></p>
+</div></footer>
+
+<div class="fixo" id="barra"><div><b>R$ 2.430</b><small>em 27/12</small></div><a class="comprar" href="https://meli.la/1eyproz" target="_blank" rel="sponsored nofollow noopener">Ver no Mercado Livre</a></div>
+
+<script>{
+const partes=[
+ {n:'Câmbio',x:17,y:64,t:'Doze marchas atrás, uma coroa na frente',d:'Um comando só para trocar. O câmbio traseiro é o Shimano Deore M6100, e o cassete 11-50 tem marcha bem leve para subida.'},
+ {n:'Freio',x:74,y:62,t:'Freio que não pede força',d:'Disco hidráulico Absolute Wild na frente e atrás. O comando vai por fluido, não por cabo, e pede menos força da mão.'},
+ {n:'Suspensão',x:63.5,y:33,t:'Aberta no buraco, travada na subida',d:'A suspensão dianteira tem trava no ombro. Solta, ela filtra pedra e raiz. Travada, a bike não afunda quando você pedala forte.'},
+ {n:'Aro 29',x:78,y:37,t:'Roda grande, obstáculo pequeno',d:'O aro 29 passa com mais facilidade por cima de pedra e raiz e ajuda a manter o embalo no estradão.'},
+ {n:'Quadro',x:46,y:42,t:'Alumínio, do 13,5 ao 21',d:'Quadro de alumínio da linha 2027, em cinco tamanhos. Suporta até 130 kg, segundo a ficha.'}
+];
+const palco=document.getElementById('palco'),lente=document.getElementById('lente'),barraP=document.getElementById('partes'),det=document.getElementById('det');
+let atual=-1;
+function abre(i){
+ atual=i===atual?-1:i;const p=partes[atual];
+ palco.classList.toggle('zoom',!!p);
+ lente.style.transform=p?`translate(${50-p.x}%,${50-p.y}%) scale(2.3)`:'none';
+ lente.style.transformOrigin=p?`${p.x}% ${p.y}%`:'50% 50%';
+ [...barraP.children].forEach((b,k)=>b.setAttribute('aria-pressed',k===atual));
+ if(p){det.querySelector('b').textContent=p.t;det.querySelector('p').textContent=p.d}
+}
+partes.forEach((p,i)=>{
+ const b=document.createElement('button');b.type='button';b.className='pt';b.style.left=p.x+'%';b.style.top=p.y+'%';b.setAttribute('aria-label','Ver '+p.n);b.onclick=e=>{e.stopPropagation();abre(i)};palco.append(b);
+ const c=document.createElement('button');c.type='button';c.textContent=p.n;c.setAttribute('aria-pressed','false');c.onclick=()=>abre(i);barraP.append(c);
+});
+palco.addEventListener('click',()=>{if(atual>=0)abre(atual)});
+
+// guia oficial da Absolute (lido em 26/12/2026): tamanho no anúncio, letra, altura mínima e máxima em cm
+const Q=[['13,5','XS',140,150],['15','S',149,162],['17','M',161,177],['19','L',176,188],['21','XL',187,200]];
+const alt=document.getElementById('alt'),lista=document.getElementById('quadros'),m=c=>(c/100).toFixed(2).replace('.',',');
+const pessoa=h=>`<svg viewBox="0 0 40 100" style="height:${h}%" aria-hidden="true"><path stroke="none" d="M12.6 9.6C12.4 3.6 15.6.6 20.4.6c4.9 0 7.8 3.300 7.6 8.200l1.700 1.200c.4.5.1 1-.5 1z"/><path stroke="none" d="M14.400 11.800h11.800c0 3.800-2.300 6.700-5.900 6.700s-5.900-2.900-5.900-6.700z"/><path stroke="none" d="M13.500 20.500h13c3.200 0 5 2 5 5L29 52H11L8.500 25.500c0-3 1.800-5 5-5z"/><path fill="none" stroke-width="4.400" stroke-linecap="round" stroke-linejoin="round" d="M10.200 25 7 38l1.200 13M29.800 25 33 38l-1.200 13"/><path fill="none" stroke-width="7.200" stroke-linecap="round" stroke-linejoin="round" d="M15 52l-.8 22 .4 20M25 52l.8 22-.4 20"/><path stroke="none" d="M8.500 96.500h9.800V100H7c0-1.800.4-2.900 1.500-3.500zM31.500 96.500h-9.800V100H33c0-1.800-.4-2.900-1.500-3.500z"/></svg>`;
+lista.innerHTML=Q.map(([q,l,a,b])=>`<li><button type="button" data-v="${Math.round((a+b)/2)}" aria-label="Quadro ${q}, tamanho ${l}, de ${m(a)} a ${m(b)} metros"><span class="fig">${pessoa((a+b)/4)}</span><b>${q}</b><span>${l}</span><span>${m(a)} a<br>${m(b)} m</span></button></li>`).join('');
+function mede(){
+ const v=+alt.value,sim=Q.filter(q=>v>=q[2]&&v<=q[3]),diz=document.getElementById('diz');
+ document.getElementById('altv').textContent=m(v)+' m';
+ [...lista.children].forEach((li,i)=>li.classList.toggle('sim',sim.includes(Q[i])));
+ diz.querySelector('b').textContent=sim.length>1?`Você serve no ${sim[0][0]} e no ${sim[1][0]}.`:`Indicado para a sua altura: ${sim[0][0]} (${sim[0][1]}).`;
+ diz.querySelector('span').textContent=sim.length>1?'O menor é mais ágil; o maior é mais confortável e estável em terreno ruim.':'Escolha esse tamanho na página da loja.';
+}
+alt.addEventListener('input',mede);lista.addEventListener('click',e=>{const b=e.target.closest('button');if(b){alt.value=b.dataset.v;mede()}});mede();
+
+const barra=document.getElementById('barra');
+new IntersectionObserver(e=>barra.classList.toggle('ver',!e[0].isIntersecting&&e[0].boundingClientRect.top<0)).observe(document.getElementById('cta'));
+}</script>
+
+<aside class="mg-convite" id="mgConvite" hidden aria-label="Convite para o grupo">
+<button type="button" class="mg-x" aria-label="Fechar">×</button>
+<b id="mgTit"></b><span id="mgTxt"></span>
+<a class="zap mg-zap" href="https://chat.whatsapp.com/Di7roR7D1TDJrg9kOMKind" target="_blank" rel="noopener">Entrar no grupo grátis</a></aside>
+<style>.mg-convite{position:fixed;left:12px;right:12px;bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:20;max-width:420px;margin:0 auto;background:#fff;color:#16181a;border-radius:18px;padding:18px 18px 16px;box-shadow:0 14px 44px rgba(0,0,0,.35);display:grid;gap:6px;font-size:16px;line-height:1.4}
+.mg-convite[hidden]{display:none}.mg-convite b{font-size:19px;line-height:1.2;padding-right:36px}.mg-x{position:absolute;top:4px;right:4px;width:44px;height:44px;border:0;background:none;font-size:26px;color:#5b6165;cursor:pointer}
+.mg-zap{display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:8px;border-radius:99px;background:#0b7a43;color:#fff;font-weight:700;text-decoration:none}.ck-aberto .mg-convite{display:none}</style>
+<script>(function(){
+var P={"slug":"absolute-nero-6","nome":"Absolute Nero 6 aro 29","preco":2430,"tit":"Quer comparar antes de decidir?","txt":"No grupo Bike eu mando bike, peça e roupa de pedal com preço conferido. É grátis e só eu posto.","titV":"Vai pensar mais um pouco?","txtV":"Entre no grupo Bike: eu mando ofertas de pedal com preço conferido, e você decide com calma."};
+var K='miguxo-convite-'+P.slug,foi=false,visto=false,cx=document.getElementById('mgConvite'),vc=false;
+function sess(k,v){try{if(v===undefined)return sessionStorage.getItem(k);sessionStorage.setItem(k,v)}catch(e){return null}}
+function ev(n){if(window.fbq)fbq('track',n,{content_name:P.nome,content_ids:[P.slug],content_type:'product',value:P.preco,currency:'BRL'})}
+function vis(){if(!vc&&window.fbq){vc=true;ev('ViewContent')}}
+foi=sess(K+'-loja')==='1';visto=sess(K)==='1';
+setTimeout(vis,0);
+document.addEventListener('click',function(e){
+ if(e.target.closest('[data-ck]'))setTimeout(vis,50);
+ if(e.target.closest('a.comprar')){foi=true;sess(K+'-loja','1');ev('InitiateCheckout')}
+ if(e.target.closest('a.direct'))ev('Contact');
+ if(e.target.closest('a.zap')){cx.hidden=true;visto=true;sess(K,'1')}
+ if(e.target.closest('.mg-x'))cx.hidden=true;
+});
+function convida(volta){if(visto)return;visto=true;sess(K,'1');document.getElementById('mgTit').textContent=volta?P.titV:P.tit;document.getElementById('mgTxt').textContent=volta?P.txtV:P.txt;cx.hidden=false}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible'&&foi)setTimeout(function(){convida(true)},600)});
+window.addEventListener('pageshow',function(){if(foi)setTimeout(function(){convida(true)},600)});
+var t0=Date.now(),fundo=0;
+addEventListener('scroll',function(){fundo=Math.max(fundo,(scrollY+innerHeight)/document.documentElement.scrollHeight)},{passive:true});
+setInterval(function(){if(!visto&&!foi&&document.visibilityState==='visible'&&Date.now()-t0>40000&&fundo>.6)convida(false)},2000);
+})();</script><div id="ck" class="ck" hidden role="dialog" aria-label="Cookies"><div class="cx"><p>🍪 Posso usar cookies da Meta para saber se o anúncio funcionou? Não pego seu nome nem telefone. <a href="../../privacidade.html#cookies">Saiba mais</a></p><div class="bt"><button type="button" data-ck="nao">Não, obrigado</button><button type="button" data-ck="sim" class="sim">Aceitar</button></div></div></div>
+<style>/* 23/12/2026: aviso no centro (antes ficava no rodapé e as pessoas passavam direto: 8 cliques do anúncio, 0 registros).
+Os dois botões têm o mesmo tamanho e peso: a escolha continua livre (LGPD), só fica visível.
+25/12/2026: no centro ele bloqueava o "Entrar no grupo". Agora é uma faixa grande embaixo, sem escurecer a tela; o botão
+fixo do rodapé só aparece depois da resposta, e o botão principal fica livre. */
+.ck{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;justify-content:center;padding:0 10px 10px;pointer-events:none}.ck[hidden]{display:none}.ck>.cx{pointer-events:auto}.ck-aberto .fixo{display:none}
+.ck>.cx{max-width:420px;width:100%;background:#1B1040;color:#fff;border-radius:18px;padding:11px 14px 12px;box-shadow:0 6px 30px rgba(0,0,0,.4);font-size:.86rem;line-height:1.35;text-align:center}
+.ck p{margin:0 0 9px}.ck a{color:#C6F43B}.ck .bt{display:flex;gap:10px}.ck button{flex:1;border-radius:99px;padding:9px 10px;font-weight:800;font-family:inherit;font-size:1rem;cursor:pointer;background:#fff;color:#1B1040;border:2px solid #fff}.ck button.sim{background:#C6F43B;border-color:#C6F43B}</style>
+<script>(function(){var K='miguxo-cookies',G='bike',ok=false,ck=document.getElementById('ck');
+function liga(){if(ok)return;ok=true;!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2124993741534905');fbq('track','PageView');}
+var v=null;try{v=localStorage.getItem(K)}catch(e){}
+if(v==='sim')liga();else if(v!=='nao'){ck.hidden=false;document.body.classList.add('ck-aberto');}
+ck.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var s=b.getAttribute('data-ck');try{localStorage.setItem(K,s)}catch(e){}ck.hidden=true;document.body.classList.remove('ck-aberto');if(s==='sim')liga();});
+document.addEventListener('click',function(e){var a=e.target.closest('a.zap,a.grupo');if(!a||!ok||!window.fbq)return;fbq('track','Lead',{content_name:G||a.getAttribute('data-g')||'grupos',content_category:'grupo_whatsapp'});},true);})();</script>
+</body>
+</html>
