@@ -132,6 +132,12 @@ footer a{color:inherit}
 .fixo.ver{transform:none}
 .fixo div{line-height:1.15}.fixo b{font:700 27px/1 "Barlow Condensed","Arial Narrow",sans-serif;display:block;white-space:nowrap}.fixo small{font-size:13px;color:var(--nevoa);white-space:nowrap}
 .fixo .comprar{min-height:50px;padding:8px 20px;font-size:17px;flex:1;max-width:340px}
+/* 29/12/2026: saída para quem fica preso no navegador do Instagram */
+.naoabriu{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;font-size:15px;line-height:1.35}
+.naoabriu p{margin:0;font-size:inherit}
+.naoabriu button{min-height:44px;padding:0 16px;border:1.5px solid currentColor;border-radius:99px;background:none;color:inherit;font:inherit;font-weight:600;cursor:pointer}
+.naoabriu output{flex-basis:100%;user-select:all;-webkit-user-select:all;overflow-wrap:anywhere}
+.naoabriu output:empty{display:none}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -145,6 +151,7 @@ footer a{color:inherit}
 <p class="sub">Absolute Nero 6: mountain bike aro 29, câmbio traseiro Shimano Deore de 12 velocidades e freio a disco hidráulico.</p>
 <div class="preco"><b>R$ 2.430</b><span>preço de 28/12, pode mudar</span></div>
 <a class="comprar" id="cta" href="https://meli.la/1eyproz" target="_blank" rel="sponsored nofollow noopener">Ver no Mercado Livre</a>
+<div class="naoabriu"><p>Não abriu? Copie o link e cole no Chrome.</p><button type="button" data-link="https://meli.la/1eyproz">Copiar link</button><output></output></div>
 </div>
 </header>
 
@@ -194,6 +201,7 @@ footer a{color:inherit}
 <p>A compra, o pagamento e a entrega são direto no Mercado Livre, na loja oficial BIKEWAY.</p>
 <div class="preco"><b>R$ 2.430</b><span>preço de 28/12, pode mudar</span></div>
 <a class="comprar" href="https://meli.la/1eyproz" target="_blank" rel="sponsored nofollow noopener">Ver no Mercado Livre</a>
+<div class="naoabriu"><p>Não abriu? Copie o link e cole no Chrome.</p><button type="button" data-link="https://meli.la/1eyproz">Copiar link</button><output></output></div>
 <p class="nota">O link abre a vitrine do Miguxo no Mercado Livre. Lá, toque em “Ir para produto” e escolha a cor e o tamanho.</p>
 </div>
 <ul class="fatos">
@@ -277,6 +285,14 @@ function mede(){
 }
 alt.addEventListener('input',mede);lista.addEventListener('click',e=>{const b=e.target.closest('button');if(b){alt.value=b.dataset.v;mede()}});mede();
 
+// copiar o link da loja (o link também aparece escrito, caso o navegador não deixe copiar)
+document.querySelectorAll('.naoabriu button').forEach(b=>b.addEventListener('click',async()=>{
+ const l=b.dataset.link;let ok=false;
+ try{await navigator.clipboard.writeText(l);ok=true}catch{
+  const x=document.createElement('textarea');x.value=l;x.readOnly=true;x.style.cssText='position:fixed;top:0;opacity:0';document.body.append(x);x.select();x.setSelectionRange(0,l.length);
+  try{ok=document.execCommand('copy')}catch{}x.remove()}
+ b.textContent=ok?'Link copiado':'Segure o link para copiar';b.nextElementSibling.textContent=l;
+}));
 const barra=document.getElementById('barra');
 new IntersectionObserver(e=>barra.classList.toggle('ver',!e[0].isIntersecting&&e[0].boundingClientRect.top<0)).observe(document.getElementById('cta'));
 }</script>
