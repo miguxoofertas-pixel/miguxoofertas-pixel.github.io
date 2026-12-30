@@ -275,29 +275,6 @@ window.addEventListener('pageshow',function(){if(foi)setTimeout(function(){convi
 var t0=Date.now(),fundo=0;
 addEventListener('scroll',function(){fundo=Math.max(fundo,(scrollY+innerHeight)/document.documentElement.scrollHeight)},{passive:true});
 setInterval(function(){if(!visto&&!foi&&document.visibilityState==='visible'&&Date.now()-t0>40000&&fundo>.6)convida(false)},2000);
-})();</script>
-<dialog class="mg-aj" id="mgAj" aria-labelledby="mgAjT"><button type="button" class="mg-x" aria-label="Fechar">×</button>
-<h2 id="mgAjT">Me ajuda a escolher</h2>
-<fieldset><legend>O que mais importa?</legend><div><label><input type="radio" name="mgq0" value="Câmera"><span>Câmera</span></label><label><input type="radio" name="mgq0" value="Bateria"><span>Bateria</span></label><label><input type="radio" name="mgq0" value="Jogos"><span>Jogos</span></label><label><input type="radio" name="mgq0" value="Preço"><span>Preço</span></label></div></fieldset><fieldset><legend>Qual celular usa hoje?</legend><div><label><input type="radio" name="mgq1" value="Samsung"><span>Samsung</span></label><label><input type="radio" name="mgq1" value="iPhone"><span>iPhone</span></label><label><input type="radio" name="mgq1" value="Motorola"><span>Motorola</span></label><label><input type="radio" name="mgq1" value="Outro"><span>Outro</span></label></div></fieldset><fieldset><legend>Quanto quer gastar?</legend><div><label><input type="radio" name="mgq2" value="Até R$ 2.000"><span>Até R$ 2.000</span></label><label><input type="radio" name="mgq2" value="Até R$ 3.500"><span>Até R$ 3.500</span></label><label><input type="radio" name="mgq2" value="Mais de R$ 3.500"><span>Mais de R$ 3.500</span></label></div></fieldset>
-<a class="direct mg-ir" href="https://ig.me/m/miguxooferta" target="_blank" rel="noopener">Copiar e abrir o Direct</a>
-<p>A mensagem vai copiada: cole na conversa. Quem responde é o Miguxo, que ganha comissão se você comprar pelo link.</p></dialog>
-<style>.mg-aj{border:0;border-radius:20px;padding:24px 20px;width:min(440px,calc(100vw - 24px));max-height:88vh;overflow:auto;background:#fff;color:#16181a;font-size:16px;line-height:1.4}.mg-aj::backdrop{background:rgba(0,0,0,.55)}
-.mg-aj h2{font-size:24px;line-height:1.15;margin:0 40px 14px 0;color:inherit}.mg-aj fieldset{border:0;padding:0;margin:0 0 16px}.mg-aj legend{font-weight:700;padding:0;margin-bottom:8px}.mg-aj fieldset div{display:flex;flex-wrap:wrap;gap:8px}
-.mg-aj label{position:relative;cursor:pointer}.mg-aj input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}.mg-aj label span{display:flex;align-items:center;min-height:44px;padding:6px 14px;border:1.5px solid #8b9298;border-radius:99px}.mg-aj input:checked+span{background:#16181a;border-color:#16181a;color:#fff}.mg-aj input:focus-visible+span{outline:3px solid #1550d0;outline-offset:2px}
-.mg-aj .mg-ir{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:12px;background:#16181a;color:#fff;font-weight:700;text-decoration:none;margin:4px 0 10px}.mg-aj p{font-size:14px;color:#4b5257;margin:0}
-.mg-abre{background:none;border:0;padding:0 4px;min-height:44px;font:inherit;font-weight:600;color:inherit;text-decoration:underline;text-underline-offset:4px;cursor:pointer;justify-self:start}</style>
-<script>(function(){
-var A=document.getElementById('mgAj'),N="Galaxy S25 256 GB azul-claro",ir=A.querySelector('.mg-ir');
-if(!A.showModal)return;
-function abre(e){e.preventDefault();e.stopPropagation();A.showModal()}
-function botao(){var b=document.createElement('button');b.type='button';b.className='mg-abre';b.textContent='Me ajuda a escolher';b.addEventListener('click',abre);return b}
-var c=document.getElementById('cta');if(c)c.insertAdjacentElement('afterend',botao());
-[].forEach.call(document.querySelectorAll('a.direct'),function(a){if(!A.contains(a))a.replaceWith(botao())});
-A.querySelector('.mg-x').addEventListener('click',function(){A.close()});
-A.addEventListener('click',function(e){if(e.target===A)A.close()});
-function msg(){var r=[].map.call(A.querySelectorAll('fieldset'),function(f){var i=f.querySelector('input:checked');return i?f.querySelector('legend').textContent+' '+i.value:null}).filter(Boolean);return 'Oi, Miguxo! Me ajuda a escolher? Vi a página: '+N+'.'+(r.length?'\n'+r.join('\n'):'')}
-ir.addEventListener('click',function(){var t=msg();function velho(){var x=document.createElement('textarea');x.value=t;A.appendChild(x);x.select();try{document.execCommand('copy')}catch(e){}x.remove()}
- if(navigator.clipboard)navigator.clipboard.writeText(t).catch(velho);else velho()});
 })();</script><div id="ck" class="ck" hidden role="dialog" aria-label="Cookies"><div class="cx"><p>🍪 Posso usar cookies da Meta para saber se o anúncio funcionou? Não pego seu nome nem telefone. <a href="../../privacidade.html#cookies">Saiba mais</a></p><div class="bt"><button type="button" data-ck="nao">Não, obrigado</button><button type="button" data-ck="sim" class="sim">Aceitar</button></div></div></div>
 <style>/* 23/12/2026: aviso no centro (antes ficava no rodapé e as pessoas passavam direto: 8 cliques do anúncio, 0 registros).
 Os dois botões têm o mesmo tamanho e peso: a escolha continua livre (LGPD), só fica visível.
