@@ -65,6 +65,11 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--lima);border-col
 #pronto ol{margin:0;padding-left:1.3em;display:grid;gap:6px}
 #pronto textarea{min-height:210px;background:#3d2790;color:#fff;border-color:#7d69c9;font-size:16px}
 #pronto button.outra{background:none;border:0;color:#fff;text-decoration:underline;text-underline-offset:4px;font:700 16px Nunito,sans-serif;min-height:44px;cursor:pointer}
+#ok{background:var(--uva);color:#fff;border-radius:24px;padding:30px 22px;display:grid;gap:14px;scroll-margin-top:16px}
+#ok[hidden]{display:none}#ok:focus{outline:none}
+#ok a,#ok button{color:#fff;font:700 17px Nunito,sans-serif;text-underline-offset:4px;text-decoration:underline;background:none;border:0;padding:0;min-height:44px;display:inline-flex;align-items:center;justify-self:start;cursor:pointer}
+.mel{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.enviar:disabled{opacity:.65;cursor:default}
 .info{background:#f6f3ff;padding-block:44px}
 .info .meio{display:grid;gap:22px}
 .info ul{margin:0;padding-left:1.2em;display:grid;gap:10px}
@@ -77,7 +82,7 @@ footer a,.info a{color:var(--uva)}
 <header class="topo lado"><div class="meio">
 <a class="marca" href="../../index.html"><svg viewBox="0 0 200 200" aria-hidden="true"><g transform="rotate(-10 100 100)"><path d="M54 100C44 84 30 70 12 66" fill="none" stroke="#C6F43B" stroke-width="4.5" stroke-linecap="round"/><path d="M76 60H172V140H76L36 100Z" fill="#C6F43B" stroke="#C6F43B" stroke-width="22" stroke-linejoin="round"/><circle cx="54" cy="100" r="6.5" fill="#2D1B69"/><circle cx="105" cy="81" r="8" fill="#1B1040"/><circle cx="147" cy="81" r="8" fill="#1B1040"/><path d="M111 109L122 119L139 104" fill="none" stroke="#1B1040" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/></g></svg>miguxo</a>
 <h1>Como foi a sua compra?</h1>
-<p>Deu certo? Deu problema? Conta para a gente. Quem lê é uma pessoa, e a resposta chega no Direct do Instagram.</p>
+<p>Deu certo? Deu problema? Escreva aqui mesmo e toque em enviar. Quem lê é uma pessoa.</p>
 </div></header>
 
 <main class="lado"><div class="meio">
@@ -93,22 +98,33 @@ footer a,.info a{color:var(--uva)}
 <h2 id="tit"></h2>
 <fieldset id="motivos"><legend class="campo">O que aconteceu?</legend><div class="motivos" id="lm"></div></fieldset>
 <div class="dica" id="dica" hidden aria-live="polite"><b></b><p></p></div>
-<div class="dupla" id="compra">
-<label class="campo" for="produto">Produto<input type="text" id="produto" maxlength="100" autocomplete="off"></label>
-<label class="campo" for="loja">Onde comprou<select id="loja"><option value="">Escolha</option><option>Mercado Livre</option><option>Shopee</option><option>Amazon</option><option>Magalu</option><option>Outra loja</option></select></label>
-</div>
 <label class="campo" for="msg"><span id="rot"></span><textarea id="msg" maxlength="380"></textarea><small>Não escreva CPF, senha, telefone nem dados de cartão.</small></label>
-<label class="campo" for="nome">Seu primeiro nome (se quiser)<input type="text" id="nome" maxlength="30" autocomplete="given-name"></label>
-<label class="aceite" id="aceite" for="pode"><input type="checkbox" id="pode"><span>Podem mostrar meu comentário nos stories e destaques do Miguxo, só com o primeiro nome. É opcional, e dá para voltar atrás quando quiser.</span></label>
+<div class="dupla" id="compra">
+<label class="campo" for="produto"><span>Produto <small>(se quiser)</small></span><input type="text" id="produto" maxlength="100" autocomplete="off"></label>
+<label class="campo" for="loja"><span>Onde comprou <small>(se quiser)</small></span><select id="loja"><option value="">Escolha</option><option>Mercado Livre</option><option>Shopee</option><option>Amazon</option><option>Magalu</option><option>Outra loja</option></select></label>
+</div>
+<label class="campo" for="nome"><span>Seu primeiro nome <small>(se quiser)</small></span><input type="text" id="nome" maxlength="30" autocomplete="given-name"></label>
+<label class="campo" id="linsta" for="insta"><span>Seu @ do Instagram <small>(se quiser resposta)</small></span><input type="text" id="insta" maxlength="40" autocomplete="off" autocapitalize="none" spellcheck="false"></label>
+<div class="mel" aria-hidden="true"><label for="site">Não preencha<input type="text" id="site" tabindex="-1" autocomplete="off"></label></div>
+<label class="aceite" id="aceite" for="pode"><input type="checkbox" id="pode"><span>Podem mostrar meu comentário no site, nos stories e nos destaques do Miguxo, só com o primeiro nome. É opcional, e dá para voltar atrás quando quiser.</span></label>
 <p class="erro" id="erro" role="alert"></p>
-<button class="enviar" type="submit">Montar minha mensagem</button>
+<button class="enviar" id="manda" type="submit">Enviar</button>
 </div>
 </form>
 
+<section id="ok" hidden tabindex="-1" aria-live="polite">
+<h2>Recebido. Obrigado!</h2>
+<p id="okt"></p>
+<a id="okd" href="https://ig.me/m/miguxooferta" target="_blank" rel="noopener">Falar no Direct</a>
+<button type="button" id="mais">Enviar outra mensagem</button>
+</section>
+
 <section id="pronto" hidden tabindex="-1">
-<h2>Falta só mandar</h2>
-<ol><li>Toque no botão: a mensagem é copiada e o Direct abre.</li><li>Segure o dedo no campo de texto, cole e envie.</li></ol>
-<button class="enviar" id="copiar" type="button">Copiar e abrir o Direct</button>
+<h2>Não consegui enviar daqui</h2>
+<p>Pode ser a internet. O que você escreveu está guardado aqui embaixo: tente de novo ou mande pelo Direct.</p>
+<button class="enviar" id="denovo" type="button">Tentar de novo</button>
+<p>Pelo Direct: toque abaixo para copiar a mensagem, depois cole na conversa e envie.</p>
+<button class="outra" id="copiar" type="button">Copiar e abrir o Direct</button>
 <p id="copiou" aria-live="polite"></p>
 <label class="campo" for="final">Sua mensagem<textarea id="final" readonly></textarea></label>
 <button class="outra" id="voltar" type="button">Mudar alguma coisa</button>
@@ -121,7 +137,7 @@ footer a,.info a{color:var(--uva)}
 <li>O Miguxo encontra ofertas e divulga. Quem vende, entrega, troca e devolve o dinheiro é a loja.</li>
 <li>Por isso, se der problema, abra também a reclamação dentro do pedido, no app onde você comprou. É o que protege o seu prazo.</li>
 <li>A gente ajuda a entender o caminho e acompanha o caso com você, mas não pode prometer a decisão da loja.</li>
-<li>Esta página não envia nem guarda nada sozinha: quem manda a mensagem é você.</li>
+<li>O que você envia é usado para ler, acompanhar o caso e responder. Seu comentário só aparece em público se você marcar que pode.</li>
 </ul>
 </div></section>
 <footer class="lado"><div class="meio"><p>Direct: <a href="https://ig.me/m/miguxooferta" target="_blank" rel="noopener">@miguxooferta</a> · <a href="../../privacidade.html">Termos e privacidade</a></p></div></footer>
@@ -129,9 +145,9 @@ footer a,.info a{color:var(--uva)}
 <script>{
 const $=id=>document.getElementById(id),f=$('f');
 const T={
- elogio:{a:'Elogio',t:'Que bom! Conta como foi',r:'O que você achou?',p:'O produto, a entrega, o preço…'},
- problema:{a:'Problema com a compra',t:'Vamos entender o que houve',r:'Conte o que aconteceu',p:'Quando comprou, o que chegou, o que a loja respondeu…'},
- sugestao:{a:'Sugestão',t:'Manda a sua ideia',r:'O que você mudaria?',p:'Um produto, um grupo novo, algo na página…'}
+ elogio:{a:'Elogio',t:'Que bom! Conta como foi',r:'O que você achou?',b:'Enviar avaliação',p:'O produto, a entrega, o preço…'},
+ problema:{a:'Problema com a compra',t:'Vamos entender o que houve',r:'Conte o que aconteceu',b:'Enviar relato',p:'Quando comprou, o que chegou, o que a loja respondeu…'},
+ sugestao:{a:'Sugestão',t:'Manda a sua ideia',r:'O que você mudaria?',b:'Enviar ideia',p:'Um produto, um grupo novo, algo na página…'}
 };
 const M=[
  ['Não chegou','Enquanto isso','Veja no pedido a data máxima de entrega. Se ela já passou, abra a reclamação ali mesmo: a loja precisa responder pelo app.'],
@@ -143,10 +159,14 @@ const M=[
 ];
 $('lm').innerHTML=M.map((m,i)=>`<label><input type="radio" name="motivo" value="${i}">${m[0]}</label>`).join('');
 const tipo=()=>f.elements.tipo.value;
-const cod='MGX-'+Array.from(crypto.getRandomValues(new Uint8Array(4)),b=>'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[b%32]).join('');
+const RECEPTOR='https://script.google.com/macros/s/AKfycbw5UUELBW03ZPLuvjXdVnGWhQoQV1yLLmBNSOnI7in9R0tywq_8aXL3yTPsv3BVez6k/exec';
+const novoId=()=>Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>b.toString(16).padStart(2,'0')).join('');
+const novoCod=()=>'MGX-'+Array.from(crypto.getRandomValues(new Uint8Array(4)),b=>'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[b%32]).join('');
+let cod=novoCod(),id=novoId(),envio=null;
 function pinta(rola){
  const k=tipo();if(!k)return;
- $('passo').hidden=false;$('pronto').hidden=true;$('erro').textContent='';
+ $('passo').hidden=false;$('pronto').hidden=true;$('ok').hidden=true;
+ $('linsta').style.display=k==='elogio'?'none':'';$('manda').textContent=T[k].b;$('erro').textContent='';
  $('tit').textContent=T[k].t;$('rot').textContent=T[k].r;$('msg').placeholder=T[k].p;
  $('motivos').hidden=k!=='problema';$('compra').hidden=k==='sugestao';$('compra').style.display=k==='sugestao'?'none':'';
  $('aceite').hidden=k!=='elogio';$('aceite').style.display=k==='elogio'?'':'none';
@@ -157,6 +177,30 @@ function pinta(rola){
 }
 f.addEventListener('change',e=>{if(e.target.name==='tipo')pinta(true);else if(e.target.name==='motivo')pinta(false)});
 const linha=s=>s.replace(/\s+/g,' ').trim();
+async function manda(){
+ const c=new AbortController(),t=setTimeout(()=>c.abort(),20000);
+ try{
+  if(!/^https:/.test(RECEPTOR))return false;
+  // text/plain evita a consulta prévia do navegador, que o Google não responde
+  const r=await fetch(RECEPTOR,{method:'POST',headers:{'content-type':'text/plain;charset=utf-8'},body:JSON.stringify(envio),signal:c.signal});
+  return (await r.json()).ok===true;
+ }catch{return false}finally{clearTimeout(t)}
+}
+async function enviar(b){
+ const era=b.textContent;b.disabled=true;b.textContent='Enviando…';
+ const foi=await manda();b.disabled=false;b.textContent=era;
+ $('passo').hidden=true;$('pronto').hidden=foi;$('ok').hidden=!foi;
+ if(foi){
+  const k=envio.tipo,sem=!envio.insta;
+  $('okt').textContent=k==='elogio'?'Sua avaliação chegou para o Miguxo.':k==='sugestao'?'Sua ideia chegou para o Miguxo.':'O número do seu caso é '+cod+'. '+(sem?'Como você não deixou o seu @, chame no Direct se quiser uma resposta.':'A resposta vai para o Direct de @'+envio.insta+'.');
+  $('okd').style.display=k==='problema'?'':'none';
+  $('msg').value='';$('pode').checked=false;cod=novoCod();id=novoId();
+ }
+ const s=foi?$('ok'):$('pronto');s.scrollIntoView({block:'start'});s.focus({preventScroll:true});
+}
+$('msg').addEventListener('input',()=>{$('erro').textContent=''});
+$('denovo').onclick=()=>enviar($('denovo'));
+$('mais').onclick=()=>{$('ok').hidden=true;f.reset();document.querySelector('.opcoes').scrollIntoView({block:'center'})};
 f.addEventListener('submit',e=>{
  e.preventDefault();const k=tipo(),msg=linha($('msg').value);
  if(k==='problema'&&f.elements.motivo.value===''){$('erro').textContent='Escolha o que aconteceu.';return}
@@ -170,7 +214,9 @@ f.addEventListener('submit',e=>{
  if(k==='elogio')l.push('Pode mostrar: '+($('pode').checked?'sim, só com o primeiro nome':'não'));
  l.push('Mensagem: '+msg);
  $('final').value=l.join('\n');$('copiou').textContent='';
- $('passo').hidden=true;$('pronto').hidden=false;$('pronto').scrollIntoView({block:'start'});$('pronto').focus({preventScroll:true});
+ const compra=k!=='sugestao';
+ envio={id,protocolo:cod,tipo:k,produto:compra?linha($('produto').value):'',loja:compra?$('loja').value:'',motivo:k==='problema'?M[+f.elements.motivo.value][0]:'',nome:linha($('nome').value),insta:k==='elogio'?'':linha($('insta').value).replace(/^@/,''),pode:k==='elogio'&&$('pode').checked,texto:msg,site:$('site').value};
+ enviar($('manda'));
 });
 $('voltar').onclick=()=>pinta(true);
 $('copiar').onclick=async()=>{
