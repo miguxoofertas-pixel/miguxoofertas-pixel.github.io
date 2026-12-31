@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>iPhone Air 256 GB · Miguxo</title>
+<meta name="description" content="iPhone Air de 256 GB: 5,64 mm de espessura, 165 g e tela de 6,5 polegadas. Preço conferido na loja oficial Apple do Mercado Livre.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#efeaec">
+<link rel="icon" href="../../icone.png">
+<link rel="preload" as="image" href="arquivos/tras-dourado.webp">
+<style>
+@font-face{font-family:Albert;font-weight:100 900;src:url(arquivos/AlbertSans.ttf);font-display:swap}
+/* cores tiradas do aparelho: o preto quente da traseira e o rosado das linhas do papel de parede */
+:root{color-scheme:light;--preto:#131114;--grafite:#2b282c;--cinza:#5f585e;--nevoa:#efeaec;--rosa:#d8aab7;--rosa2:#f3e3e8}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--nevoa);color:var(--preto);font:400 18px/1.5 Albert,system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+img{max-width:100%;display:block}
+h1,h2,h3,p{margin:0}
+h1,h2{font-weight:300;line-height:1.02;letter-spacing:-.028em;text-wrap:balance}
+h2{font-size:clamp(38px,6.4vw,76px)}
+.meio{max-width:1120px;margin:0 auto}
+.faixa{padding:clamp(64px,10vw,132px) max(5vw,20px)}
+.publi{background:var(--preto);color:#e9e1e5;font-size:13px;line-height:1.35;padding:8px max(5vw,18px);text-align:center}
+.nota{font-size:15px;color:var(--cinza);max-width:44em}.nota a{color:inherit}
+a:focus-visible,button:focus-visible,summary:focus-visible,.gira:focus-visible{outline:3px solid #9a4d63;outline-offset:3px}
+
+/* ---------- o aparelho: medidas reais (74,7 x 156,2 x 5,64 mm) e fotos do anúncio, desenhado em WebGL ---------- */
+.fone{width:var(--w);height:0;position:absolute;visibility:hidden}
+.tela3d{position:absolute;pointer-events:none;width:100%}
+.gira .tela3d{left:0;top:-15%;height:130%}
+.palco .tela3d{inset:0;height:100%}
+/* foto parada: aparece até o 3D ficar pronto e em aparelho sem WebGL */
+.parada{--w:clamp(110px,16svh,190px);width:var(--w);height:auto;border-radius:calc(var(--w)*.176);transform:rotate(-68deg)}
+.pronto .parada{display:none}
+@media(min-width:900px){.parada{--w:clamp(210px,20vw,290px);transform:rotate(-10deg)}}
+.sombra{position:absolute;left:50%;top:50%;border-radius:50%;background:radial-gradient(closest-side,rgba(38,24,31,.42),transparent);pointer-events:none}
+
+/* ---------- topo ---------- */
+.topo{display:grid;overflow:clip;position:relative}
+.topo .cena3d{height:clamp(200px,38svh,420px);position:relative;display:grid;place-items:center}
+.gira{cursor:grab;touch-action:pan-y;display:grid;place-items:center;width:100%;height:100%}
+.gira:active{cursor:grabbing}
+.gira .fone{--w:clamp(120px,19svh,190px)}
+.topo .sombra{width:min(88%,460px);height:70px;transform:translate(-50%,clamp(66px,13svh,150px))}
+.topo .txt{padding:0 max(5vw,20px) 44px;display:grid;gap:14px;align-content:center;justify-items:start}
+h1{font-size:clamp(40px,11.4vw,56px)}
+.cores{display:flex;align-items:center;gap:4px;padding:0 max(5vw,20px) 6px;margin-left:-8px;font-size:15px;color:var(--grafite)}.cores span{margin-left:8px;line-height:1.25}
+.cores button{flex:none;width:44px;height:44px;padding:0;border:0;background:none;display:grid;place-items:center;cursor:pointer}
+.cores button::before{content:"";width:28px;height:28px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1px rgba(0,0,0,.22);outline:2px solid transparent;outline-offset:3px}
+.cores button[aria-pressed=true]::before{outline-color:var(--preto)}
+.sub{max-width:31em;color:var(--grafite)}
+.preco{display:grid;gap:4px}
+.preco .de{font-size:16px;color:var(--cinza)}.preco .de s{color:var(--preto);font-weight:600;text-decoration-color:#b2334f;text-decoration-thickness:2px}
+.preco .por{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
+.preco b{font-size:clamp(38px,9.6vw,58px);font-weight:600;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+.preco .q{background:#b2334f;color:#fff;border-radius:8px;padding:6px 11px;font-size:16px;font-weight:700;line-height:1.15}
+.preco small{font-size:15px;color:var(--cinza)}
+.comprar{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 32px;border-radius:99px;background:var(--preto);color:#fff;font-weight:600;font-size:19px;text-decoration:none;text-align:center;transition:transform .16s cubic-bezier(.23,1,.32,1),background .2s}
+.comprar:active{transform:scale(.97)}
+@media(hover:hover){.comprar:hover{background:#3a333a}}
+.depois{font-size:16px;line-height:1.4;color:var(--grafite)}
+.naoabriu{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;font-size:15px;line-height:1.35}
+.naoabriu button{min-height:44px;padding:0 16px;border:1.5px solid currentColor;border-radius:99px;background:none;color:inherit;font:inherit;font-weight:600;cursor:pointer}
+.naoabriu output{flex-basis:100%;user-select:all;-webkit-user-select:all;overflow-wrap:anywhere}.naoabriu output:empty{display:none}
+.dica-gira{position:absolute;right:max(5vw,18px);bottom:4px;font-size:14px;color:var(--cinza);pointer-events:none}
+@media(max-width:899px){.ck-aberto .topo .cena3d{height:22svh}.ck-aberto .gira .fone{--w:13svh}.ck-aberto .topo .sub,.ck-aberto .dica-gira{display:none}.ck-aberto .topo .txt{gap:9px}}
+@media(min-width:900px){
+ .topo{grid-template-columns:1fr 1.05fr;min-height:min(90svh,860px);align-items:center;grid-template-rows:1fr auto}
+ .topo .cena3d{grid-column:2;grid-row:1/3;height:100%;min-height:560px}
+ .topo .txt{grid-column:1;grid-row:1;align-self:end}
+ .topo .cores{grid-column:1;grid-row:2;align-self:start;padding-left:max(5vw,calc((100vw - 1120px)/2));padding-bottom:36px}
+ .gira .fone{--w:clamp(230px,21vw,300px)}
+ .topo .sombra{width:80%;height:96px;transform:translate(-50%,212px)}
+ .topo .txt{padding-block:36px 6px;padding-left:max(5vw,calc((100vw - 1120px)/2));gap:20px}
+ h1{font-size:clamp(46px,4.9vw,76px)}
+ .dica-gira{right:auto;left:50%;transform:translateX(-50%);bottom:28px}
+}
+
+/* ---------- palco: a rolagem gira o aparelho ---------- */
+.rolo{position:relative;height:560svh}
+.palco{position:sticky;top:0;height:100svh;overflow:clip;background:var(--fundo,var(--nevoa))}
+.palco .fone{--w:clamp(140px,22.5svh,300px);}
+.palco::after{content:"";position:absolute;inset:auto 0 0;height:50%;background:linear-gradient(transparent,var(--fundo,var(--nevoa)) 26%);pointer-events:none}
+.fala{z-index:1;position:absolute;left:max(5vw,20px);right:max(5vw,20px);bottom:calc(92px + env(safe-area-inset-bottom,0px));display:grid;gap:10px;opacity:0;visibility:hidden;color:var(--tinta,var(--preto))}
+.fala h2{font-size:clamp(34px,9.4vw,54px)}
+.fala p{max-width:31em}
+.fala small{font-size:14px;opacity:.82}
+.medidas{list-style:none;margin:2px 0 0;padding:0;display:grid;gap:8px;max-width:440px;width:100%}
+.medidas li{display:grid;grid-template-columns:7.6em 1fr;align-items:center;gap:10px;font-size:15px;line-height:1.2}
+.medidas i{display:flex;align-items:center;gap:8px;font-style:normal;font-weight:600;font-variant-numeric:tabular-nums}
+.medidas i::before{content:"";height:10px;border-radius:3px;background:#a89da4;width:calc(var(--mm)*7%)}
+.medidas .air i::before{background:#b2334f}
+.passos{z-index:1;position:absolute;right:max(3vw,12px);top:50%;transform:translateY(-50%);display:grid;gap:10px}
+.passos i{width:7px;height:7px;border-radius:50%;background:var(--tinta,var(--preto));opacity:.25;transition:opacity .25s,transform .25s}
+.passos i.on{opacity:1;transform:scale(1.5)}
+@media(min-width:900px){
+ .palco::after{display:none}
+ .palco .fone{--w:clamp(230px,34svh,340px)}
+ .fala{bottom:auto;top:50%;transform:translateY(-50%);width:min(40vw,500px);right:auto;left:max(5vw,calc((100vw - 1120px)/2));gap:18px}
+ .fala.dir{left:auto;right:max(5vw,calc((100vw - 1120px)/2))}
+ .fala h2{font-size:clamp(54px,5.6vw,88px)}
+}
+/* sem rolagem animada (menos movimento ou sem JavaScript): as mesmas falas, em lista */
+html:not(.anima) .rolo{height:auto}
+html:not(.anima) .palco{position:static;height:auto;display:grid;gap:56px;padding:64px max(5vw,20px)}
+html:not(.anima) .palco .tela3d,html:not(.anima) .passos{display:none}
+html:not(.anima) .fala{position:static;opacity:1;visibility:visible;transform:none;width:auto;color:var(--preto)}
+
+/* ---------- para quem serve ---------- */
+.serve{background:#fff}
+.dois{display:grid;gap:44px;margin-top:44px}
+.dois h3{font-size:24px;font-weight:600;letter-spacing:-.01em;margin-bottom:6px}
+.dois ul{list-style:none;margin:0;padding:0}
+.dois li{padding:16px 0;border-bottom:1px solid #e0d8dc}
+.dois li b{display:block;font-weight:600}
+@media(min-width:800px){.dois{grid-template-columns:1fr 1fr;gap:80px}}
+
+/* ---------- eSIM ---------- */
+.esim{background:var(--rosa2)}
+.esim .meio{display:grid;gap:28px}
+.esim .intro{display:grid;gap:16px;max-width:36em}
+.ops{display:flex;flex-wrap:wrap;gap:10px}
+.ops button{min-height:52px;padding:0 24px;border-radius:99px;border:1.5px solid #8b6470;background:none;color:var(--preto);font:600 18px Albert,sans-serif;cursor:pointer;transition:background .2s,color .2s}
+.ops button[aria-pressed=true]{background:var(--preto);border-color:var(--preto);color:#fff}
+.resp{background:#fff;border-radius:16px;padding:24px;max-width:680px;display:grid;gap:8px;min-height:154px;align-content:start}
+.resp b{font-size:24px;font-weight:600;line-height:1.2}
+
+/* ---------- compra ---------- */
+.compra .meio{display:grid;gap:44px}
+.caixa{display:grid;gap:18px;align-content:start;justify-items:start}
+.fatos{list-style:none;margin:0;padding:0}
+.fatos li{display:grid;grid-template-columns:7.4em 1fr;gap:14px;padding:15px 0;border-bottom:1px solid #d3c9ce}
+.fatos b{font-weight:600}
+@media(min-width:820px){.compra .meio{grid-template-columns:1fr 1fr;gap:80px}}
+
+/* ---------- dúvidas ---------- */
+.duvidas{background:var(--preto);color:#fff}
+.duvidas .meio{max-width:820px}.duvidas h2{margin-bottom:26px}
+details{border-bottom:1px solid #484048}
+summary{cursor:pointer;font-weight:600;font-size:20px;padding:20px 38px 20px 0;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:12px;font-size:30px;font-weight:300;line-height:1.3;color:var(--rosa)}
+details[open] summary::after{content:"–"}
+details p{padding:0 0 22px;color:#ddd3d8;max-width:40em}
+
+/* ---------- grupo e rodapé ---------- */
+.grupo{background:#fff}.grupo .meio{display:grid;gap:20px;max-width:900px}
+.vit{list-style:none;margin:6px 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.vit li{display:grid;gap:6px;align-content:start}.vit img{width:100%;height:120px;object-fit:contain}
+.vit span{font-size:15px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.vit b{font-weight:600}
+@media(min-width:700px){.vit{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.entrar{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:12px 28px;border-radius:99px;background:#0b7a43;color:#fff;font-weight:600;text-decoration:none;justify-self:start}
+footer{font-size:14px;line-height:1.5;padding:32px max(5vw,20px);color:#4d464b}
+footer .meio{display:grid;gap:10px}footer a{color:inherit}
+
+.fixo{position:fixed;left:0;right:0;bottom:0;z-index:9;background:var(--preto);color:#fff;padding:10px max(4vw,14px) calc(10px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;justify-content:center;gap:18px;transform:translateY(110%);transition:transform .3s cubic-bezier(.23,1,.32,1)}
+.fixo.ver{transform:none}
+.fixo div{line-height:1.15}.fixo b{font-size:23px;font-weight:600;letter-spacing:-.02em;display:block;white-space:nowrap}.fixo small{font-size:13px;color:#d9cfd4;white-space:nowrap}
+.fixo .comprar{background:#fff;color:var(--preto);min-height:50px;padding:8px 18px;font-size:17px;flex:1;max-width:340px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="publi">📢 Publi: link de afiliado. Se você comprar, o Miguxo ganha uma comissão e você não paga nada a mais.</div>
+
+<header class="topo">
+<div class="cena3d"><div class="sombra"></div><div class="gira" id="gira" tabindex="0" role="img" aria-label="iPhone Air em 3D. Arraste ou use as setas para girar."><img class="parada" src="arquivos/tras-dourado.webp" alt="" width="760" height="1589" draggable="false"></div><span class="dica-gira">Arraste para girar</span></div>
+<div class="cores" role="group" aria-label="Cor do aparelho"><span id="corNome" aria-live="polite">Dourado-claro</span></div>
+<div class="txt">
+<h1>Some no bolso.<br>Aparece na mão.</h1>
+<p class="sub">iPhone Air de 256 GB. São 5,64&nbsp;mm, 165&nbsp;g e uma tela de 6,5&nbsp;polegadas.</p>
+<div class="preco"><span class="de"><s>R$ 10.499</s> no lançamento, na Apple (set/2025)</span><div class="por"><b>R$ 5.699,05</b><span class="q">−45%</span></div><small>no Pix, preço de 31/12, pode mudar</small></div>
+<a class="comprar" id="cta" href="https://meli.la/2M43kL3" target="_blank" rel="sponsored nofollow noopener">Ver no Mercado Livre</a>
+<p class="depois">Coloque seu CEP na loja antes de tudo: a entrega depende da sua região.</p>
+<div class="naoabriu"><p>Não abriu? Copie o link e cole no Chrome.</p><button type="button" data-link="https://meli.la/2M43kL3">Copiar link</button><output></output></div>
+</div>
+</header>
+
+<main>
+<section class="rolo" id="rolo" aria-label="O iPhone Air de perto">
+<div class="palco" id="palco">
+<div class="fala"><h2>5,64 milímetros</h2><p>É a espessura do corpo, na medida oficial. A área da câmera é mais alta, como dá para ver aqui.</p>
+<ul class="medidas"><li class="air" style="--mm:5.64"><span>iPhone Air</span><i>5,64 mm</i></li><li style="--mm:7.95"><span>iPhone 17</span><i>7,95 mm</i></li><li style="--mm:8.75"><span>iPhone 17 Pro</span><i>8,75 mm</i></li></ul></div>
+<div class="fala dir"><h2>Moldura de titânio, corpo de vidro</h2><p>Ceramic Shield 2 na frente e Ceramic Shield atrás. Resiste a água até 6 metros por 30 minutos (IP68).</p><small>A resistência diminui com o uso, e a garantia não cobre dano por líquido.</small></div>
+<div class="fala"><h2>Uma câmera só. De 48 MP.</h2><p>Ela também faz zoom de 2x com qualidade óptica. Na frente, 18 MP com foco automático.</p><small>Não tem lente ultra-angular, aquela que abre o cenário.</small></div>
+<div class="fala dir"><h2>6,5 polegadas que deslizam</h2><p>Tela OLED de até 120 Hz: rolar, jogar e assistir fica mais suave. No sol, o brilho chega a 3.000 nits.</p></div>
+<div class="fala"><h2>Rápido hoje, folgado depois</h2><p>Chip A19 Pro, 256 GB e Apple Intelligence em português. A bateria faz até 27 horas de vídeo, na conta da Apple.</p><small>Em uso pesado dura menos: jogo, câmera e 5G gastam mais que vídeo.</small></div>
+<div class="passos" id="passos" aria-hidden="true"></div>
+</div>
+</section>
+
+<section class="faixa serve">
+<div class="meio">
+<h2>É para você?</h2>
+<div class="dois">
+<div><h3>Combina com quem</h3><ul>
+<li><b>Cansou de celular pesado</b>São 165 g com tela grande.</li>
+<li><b>Vive com ele na mão ou no bolso</b>O corpo fino muda como ele se acomoda.</li>
+<li><b>Fotografa gente, comida e viagem</b>A câmera de 48 MP dá conta do dia a dia.</li>
+<li><b>Já usa eSIM, ou topa mudar</b>Dá para guardar oito ou mais linhas no aparelho.</li></ul></div>
+<div><h3>Melhor olhar outro modelo se você</h3><ul>
+<li><b>Precisa de chip físico</b>Ele não tem gaveta de chip, só eSIM.</li>
+<li><b>Gosta de foto ultra-angular ou zoom longo</b>São recursos de modelos com mais câmeras.</li>
+<li><b>Passa o dia longe da tomada</b>Quem usa muito pode precisar recarregar antes da noite.</li>
+<li><b>Ouve música sem fone</b>Quem comprou conta que é um alto-falante só, sem som estéreo.</li></ul></div>
+</div>
+</div>
+</section>
+
+<section class="faixa esim">
+<div class="meio">
+<div class="intro"><h2>Seu número funciona nele?</h2><p>O iPhone Air usa só eSIM, o chip virtual. Toque na sua operadora para ver o que a Apple lista para o Brasil.</p></div>
+<div class="ops" id="ops" role="group" aria-label="Operadora"></div>
+<div class="resp" id="resp" aria-live="polite"><b>Claro, TIM, Vivo e Algar aparecem na lista da Apple</b><p>Escolha a sua para ver como passar o número.</p></div>
+<p class="nota">Fonte: <a href="https://support.apple.com/pt-br/101569" target="_blank" rel="noopener">lista de operadoras com eSIM da Apple</a>, lida em 31/12/2026. Plano, taxa e prazo são da operadora: confirme com ela antes de comprar.</p>
+</div>
+</section>
+
+<section class="faixa compra">
+<div class="meio">
+<div class="caixa">
+<h2>Quem vende e como chega</h2>
+<p>A compra, o pagamento e a entrega são direto no Mercado Livre, na loja oficial Apple de lá.</p>
+<div class="preco"><div class="por"><b>R$ 5.699,05</b><span class="q">−45% desde o lançamento</span></div><small>no Pix, preço de 31/12, pode mudar</small></div>
+<a class="comprar" href="https://meli.la/2M43kL3" target="_blank" rel="sponsored nofollow noopener">Ver no Mercado Livre</a>
+<div class="naoabriu"><p>Não abriu? Copie o link e cole no Chrome.</p><button type="button" data-link="https://meli.la/2M43kL3">Copiar link</button><output></output></div>
+</div>
+<ul class="fatos">
+<li><b>Loja</b><span>Loja oficial Apple, vendido por Mercado Livre Eletronicos</span></li>
+<li><b>Avaliação</b><span>4,8 de 5, com 1.232 avaliações, lida em 31/12</span></li>
+<li><b>Parcelas</b><span>R$ 5.999 em 10x de R$ 599,90 sem juros, em 31/12</span></li>
+<li><b>Garantia</b><span>12 meses de fábrica</span></li>
+<li><b>Devolução</b><span>Grátis até 30 dias depois de receber</span></li>
+<li><b>Na caixa</b><span>iPhone, cabo USB-C de 1 m e documentação. O carregador de tomada não vem</span></li>
+<li><b>Entrega</b><span>Não chega a todo CEP. Coloque o seu na loja para ver prazo e frete</span></li>
+</ul>
+</div>
+</section>
+
+<section class="faixa duvidas">
+<div class="meio">
+<h2>O que um amigo te contaria antes</h2>
+<details open><summary>O desconto é de hoje?</summary><p>Não é só de hoje. Os −45% comparam com o preço de lançamento, de setembro de 2025, e o valor foi caindo ao longo de 2026. Por isso eu mostro a data do preço que vi.</p></details>
+<details><summary>Como passo meu número para o eSIM?</summary><p>Com Claro, TIM e Vivo, a Apple lista a transferência rápida: o iPhone novo puxa o número do antigo. Quem vem de Android pode pedir o eSIM à operadora, por QR code ou aplicativo.</p></details>
+<details><summary>A bateria aguenta o dia?</summary><p>Depende do uso. A Apple fala em até 27 horas de vídeo. Entre quem comprou, a maioria que comenta diz que dura o dia em uso moderado, e uma parte achou curta em uso intenso. Com adaptador de 20 W, vendido à parte, vai a 50% em até 30 minutos.</p></details>
+<details><summary>Ele entorta por ser tão fino?</summary><p>A moldura é de titânio. Eu não testei o aparelho, então não prometo: use com cuidado e evite sentar com ele no bolso de trás.</p></details>
+<details><summary>Existe em outras cores?</summary><p>Existe também o preto-espacial, que estava esgotado na loja oficial em 31/12. O dourado-claro, o branco-nuvem e o azul-céu estavam à venda pelo mesmo preço.</p></details>
+</div>
+</section>
+
+<section class="faixa grupo">
+<div class="meio">
+<h2>Vai esperar baixar?</h2>
+<p>Entre no grupo iPhone e Apple do Miguxo no WhatsApp. É grátis, só o Miguxo posta e você sai quando quiser. Isto foi para o grupo nos últimos dias:</p>
+<ul class="vit"><li><img src="https://http2.mlstatic.com/D_NQ_NP_2X_776067-MLA96869935461_102025-F.webp" alt="" loading="lazy" width="96" height="96"><span>iPhone Air 256 GB (somente eSIM)</span><b>R$ 5.699,05</b></li><li><img src="https://http2.mlstatic.com/D_NQ_NP_2X_831434-MLA96401363339_102025-F.webp" alt="" loading="lazy" width="96" height="96"><span>Apple iPhone 15 (128 GB) - Azul - Distribuidor Autorizado</span><b>R$ 3.737,09</b></li><li><img src="https://http2.mlstatic.com/D_NQ_NP_2X_629902-MLA117484564215_092026-F.webp" alt="" loading="lazy" width="96" height="96"><span>Apple Watch SE 3 GPS 40 mm Caixa Meia-noite Pulseira Esportiva Azul-marinho P/M - Distribuidor Autorizado</span><b>R$ 2.484,74</b></li><li><img src="https://http2.mlstatic.com/D_NQ_NP_2X_983699-MLA96154876825_102025-F.webp" alt="" loading="lazy" width="96" height="96"><span>Apple AirPods Pro 3 - Distribuidor Autorizado</span><b>R$ 2.287,18</b></li></ul>
+<p class="nota">Preços do dia em que foram para o grupo.</p>
+<a class="zap entrar" href="https://chat.whatsapp.com/H1UFxVSsWbrKOZkPI8MlxR" target="_blank" rel="noopener">Entrar no grupo iPhone</a>
+</div>
+</section>
+</main>
+
+<footer><div class="meio">
+<p>Página de divulgação feita pelo Miguxo, que é independente: não representa a Apple nem o Mercado Livre. iPhone é marca da Apple Inc. Ficha técnica lida no site da Apple e preço lido no anúncio, em 31/12/2026. Preço, estoque e condições são da loja e podem mudar.</p>
+<p>O aparelho em 3D foi montado pelo Miguxo com as fotos do anúncio e as medidas oficiais. É uma ilustração: detalhes da borda são aproximados.</p>
+<p><a href="../atendimento/">Já comprou? Conte como foi ou peça ajuda</a></p>
+<p><a href="../../privacidade.html">Termos e privacidade</a></p>
+</div></footer>
+
+<div class="fixo" id="barra"><div><b>R$ 5.699,05</b><small>no Pix, em 31/12</small></div><a class="comprar" href="https://meli.la/2M43kL3" target="_blank" rel="sponsored nofollow noopener">Ver no Mercado Livre</a></div>
+
+<script>{
+const $=i=>document.getElementById(i),calma=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// o aparelho em WebGL: a placa de vídeo suaviza as bordas em cada quadro
+const VS=`#version 300 es
+in vec3 p,n;in vec2 t;in float m;uniform mat3 R;uniform vec3 T;uniform vec2 V;uniform float S,P;out vec3 N,Q;out vec2 U;flat out int M;
+void main(){Q=R*p*S+T;N=R*n;U=t;M=int(m+.5);gl_Position=vec4(Q.x*2./V.x,-Q.y*2./V.y,-Q.z/3000.,1.-Q.z/P);}`;
+const FS=`#version 300 es
+precision highp float;in vec3 N,Q;in vec2 U;flat in int M;uniform sampler2D A,B;uniform float P;uniform vec3 lo,hi;out vec4 o;
+void main(){vec3 n=normalize(N),v=normalize(vec3(0,0,P)-Q),r=reflect(-v,n);float f=max(dot(n,v),0.);vec3 c;
+if(M==2){float e=.3+.5*smoothstep(-.5,.75,-r.y)+.4*smoothstep(.35,.8,r.z)*smoothstep(1.,.7,abs(r.x));c=mix(lo,hi,clamp(e,0.,1.))*mix(.66,1.,smoothstep(0.,.42,f));}
+else if(M==3)c=lo*.42;
+else if(M==5)c=vec3(.085,.08,.095);
+else{c=M==0?texture(A,U).rgb:texture(B,U).rgb;float k=(r.x*.8-r.y*.5-.34)/.13;
+ if(M==4)c*=.66+.34*f-.05*n.y;else c=c*(.9+.1*f)+exp(-k*k)*(M==0?.13:.1);}
+o=vec4(min(c,1.),1.);}`;
+const METAL={dourado:[[.47,.43,.33],[1,.985,.93]],branco:[[.42,.42,.44],[1,1,1]],azul:[[.37,.44,.52],[.94,.98,1]]};
+// malha em larguras do aparelho; x para a direita, y para baixo, z para quem olha a tela
+const MALHA=(()=>{
+ const E=.0755,H=2.091,d=[],reto={p:(x,y,z)=>[x,y,z],n:(x,y,z)=>[x,y,z]};
+ const contorno=(w,h,r,seg)=>{const l=[];[[w/2-r,h/2-r,0],[r-w/2,h/2-r,90],[r-w/2,r-h/2,180],[w/2-r,r-h/2,270]].forEach(([x,y,g])=>{for(let i=0;i<=seg;i++){const a=(g+i*90/seg)*Math.PI/180,c=Math.cos(a),s=Math.sin(a);l.push([x+r*c,y+r*s,c,s])}});return l};
+ const vert=(e,m,x,y,z,a,b,c)=>{const p=e.p(x,y,z),n=e.n(a,b,c);d.push(...p,...n,m===0?p[0]+.5:.5-p[0],p[1]/H+.5,m)};
+ // perfil: [recuo, z]; a normal sai da inclinação de cada trecho, suavizada entre vizinhos
+ const casca=(cx,cy,w,h,r,seg,pf,m,e=reto)=>{const c=contorno(w,h,r,seg),q=pf.length;
+  const nt=pf.map((_,i)=>{let a=0,b=0;for(const j of[i-1,i])if(j>=0&&j<q-1){const dd=pf[j+1][0]-pf[j][0],dz=pf[j+1][1]-pf[j][1],L=Math.hypot(dd,dz)||1,s=Math.sign(pf[q-1][1]-pf[0][1]);a+=s*dz/L;b+=s*dd/L}const L=Math.hypot(a,b)||1;return[a/L,b/L]});
+  const v=(k,i)=>{const o=c[k%c.length],[u,z]=pf[i],[a,b]=nt[i];vert(e,m,cx+o[0]-o[2]*u,cy+o[1]-o[3]*u,z,o[2]*a,o[3]*a,b)};
+  for(let k=0;k<c.length;k++)for(let i=0;i<q-1;i++){v(k,i);v(k+1,i);v(k,i+1);v(k+1,i);v(k+1,i+1);v(k,i+1)}};
+ const tampa=(cx,cy,w,h,r,seg,z,nz,m,e=reto)=>{const c=contorno(w,h,r,seg);for(let k=0;k<c.length;k++){const a=c[k],b=c[(k+1)%c.length];vert(e,m,cx,cy,z,0,0,nz);vert(e,m,cx+a[0],cy+a[1],z,0,0,nz);vert(e,m,cx+b[0],cy+b[1],z,0,0,nz)}};
+ const b=.012,S=28,meio=[[b,E/2],[b*.55,E/2-b*.1],[b*.2,E/2-b*.38],[0,E/2-b],[0,b-E/2],[b*.2,b*.38-E/2],[b*.55,b*.1-E/2],[b,-E/2]];
+ casca(0,0,1,H,.176,S,meio.map(([u,z])=>[u,z]),2);
+ tampa(0,0,1-2*b,H-2*b,.176-b,S,E/2,1,0);tampa(0,0,1-2*b,H-2*b,.176-b,S,-E/2,-1,1);
+ // relevo da câmera e a lente (uma só), com a altura da foto de perfil
+ const ry=.0397+.1715-H/2;casca(0,ry,.87,.343,.1715,S,[[-.013,-.5*E],[-.005,-.56*E],[0,-.68*E],[0,-.95*E],[.004,-1.02*E],[.012,-1.06*E]],4);tampa(0,ry,.846,.319,.1595,S,-1.06*E,-1,1);
+ const lx=.281,ly=.2116-H/2;casca(lx,ly,.21,.21,.105,S,[[0,-1.05*E],[0,-1.5*E],[.003,-1.56*E],[.009,-1.58*E]],2);tampa(lx,ly,.192,.192,.096,S,-1.58*E,-1,1);
+ // botões e porta: peças deitadas nas laterais
+ const peca=(e,c,L,g,alto,m)=>{tampa(c,0,L+.007,g+.007,(g+.007)/2,10,.0008,1,3,e);if(alto){casca(c,0,L,g,g/2,10,[[0,0],[0,alto*.6],[.003,alto]],m,e);tampa(c,0,L-.006,g-.006,g/2-.003,10,alto,1,m,e)}else tampa(c,0,L,g,g/2,10,.0014,1,m,e)};
+ const lado=s=>({p:(x,y,z)=>[s*(.5+z),x,y],n:(x,y,z)=>[s*z,x,y]}),base={p:(x,y,z)=>[x,H/2+z,y],n:(x,y,z)=>[x,z,y]};
+ const ini=.176-H/2,C=H-.352,em=(a,l)=>[ini+(a+l/2)*C,l*C];
+ peca(lado(1),...em(.14,.15),.036,.005,2);[[.05,.06],[.16,.09],[.27,.09]].forEach(([a,l])=>peca(lado(-1),...em(a,l),.036,.005,2));
+ peca(base,0,.12,.036,0,5);
+ return new Float32Array(d)})();
+const FONES=[];
+function fone3d(caixa,P){
+ const tela=document.createElement('canvas');tela.className='tela3d';tela.setAttribute('aria-hidden','true');
+ const gl=tela.getContext('webgl2',{antialias:true,alpha:true,powerPreference:'low-power'});if(!gl)return null;
+ const regua=document.createElement('i');regua.className='fone';caixa.append(regua,tela);
+ let u={},tx={},cor='dourado',w=0,W=0,A=0,ult=null;
+ const mult=(a,b)=>{const r=[];for(let i=0;i<3;i++)for(let j=0;j<3;j++)r.push(a[i*3]*b[j]+a[i*3+1]*b[3+j]+a[i*3+2]*b[6+j]);return r};
+ const gira={x:a=>[1,0,0,0,Math.cos(a),-Math.sin(a),0,Math.sin(a),Math.cos(a)],y:a=>[Math.cos(a),0,Math.sin(a),0,1,0,-Math.sin(a),0,Math.cos(a)],z:a=>[Math.cos(a),-Math.sin(a),0,Math.sin(a),Math.cos(a),0,0,0,1]};
+ function monta(){
+  const pr=gl.createProgram();[[gl.VERTEX_SHADER,VS],[gl.FRAGMENT_SHADER,FS]].forEach(([k,s])=>{const h=gl.createShader(k);gl.shaderSource(h,s);gl.compileShader(h);if(!gl.getShaderParameter(h,gl.COMPILE_STATUS)&&!gl.isContextLost())throw new Error(gl.getShaderInfoLog(h));gl.attachShader(pr,h)});
+  gl.linkProgram(pr);gl.useProgram(pr);for(const k of['R','T','V','S','P','A','B','lo','hi'])u[k]=gl.getUniformLocation(pr,k);
+  gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,MALHA,gl.STATIC_DRAW);
+  [['p',3,0],['n',3,12],['t',2,24],['m',1,32]].forEach(([k,n,o])=>{const l=gl.getAttribLocation(pr,k);gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,n,gl.FLOAT,false,36,o)});
+  gl.enable(gl.DEPTH_TEST);gl.uniform1i(u.A,0);gl.uniform1i(u.B,1);tx={};
+ }
+ const an=()=>gl.getExtension('EXT_texture_filter_anisotropic');
+ function foto(k){if(tx[k])return;const o=tx[k]={n:0};['frente','tras'].forEach((l,i)=>{const im=new Image();im.onload=()=>{if(gl.isContextLost()||tx[k]!==o)return;const x=o[i]=gl.createTexture();gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,x);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,im);gl.generateMipmap(gl.TEXTURE_2D);
+   gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);const e=an();if(e)gl.texParameterf(gl.TEXTURE_2D,e.TEXTURE_MAX_ANISOTROPY_EXT,8);
+   if(++o.n===2)redesenha()};im.src=`arquivos/${l}-${k}.webp`})}
+ function mede(){w=regua.offsetWidth;W=tela.clientWidth;A=tela.clientHeight;
+  // desenha em pelo menos 2x e o navegador reduz: suaviza o que a placa deixar passar. Teto de pontos para não pesar
+  const esc=Math.min(Math.max(devicePixelRatio||1,2),Math.sqrt(3.6e6/Math.max(1,W*A)));tela.width=Math.round(W*esc);tela.height=Math.round(A*esc);redesenha()}
+ let vale=null;
+ function pinta(q){ult=q;const o=tx[cor];if(o&&o.n===2)vale=cor;if(!vale||!w||gl.isContextLost())return;const c=tx[vale];
+  let R=[1,0,0,0,1,0,0,0,1];for(const[k,g]of q.giro)R=mult(R,gira[k](g*Math.PI/180));
+  gl.viewport(0,0,tela.width,tela.height);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+  gl.uniformMatrix3fv(u.R,true,R);gl.uniform3f(u.T,q.dx||0,q.dy||0,0);gl.uniform2f(u.V,W,A);gl.uniform1f(u.S,w*(q.e||1));gl.uniform1f(u.P,P);gl.uniform3fv(u.lo,METAL[vale][0]);gl.uniform3fv(u.hi,METAL[vale][1]);
+  [0,1].forEach(i=>{gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,c[i])});gl.drawArrays(gl.TRIANGLES,0,MALHA.length/9);caixa.classList.add('pronto')}
+ const redesenha=()=>{if(ult)pinta(ult)};
+ monta();foto(cor);new ResizeObserver(mede).observe(tela);new ResizeObserver(mede).observe(regua);mede();
+ tela.addEventListener('webglcontextlost',e=>e.preventDefault());tela.addEventListener('webglcontextrestored',()=>{vale=null;monta();foto(cor)});
+ const eu={pinta,cor:k=>{cor=k;foto(k);redesenha()}};FONES.push(eu);return eu;
+}
+
+// cor escolhida: muda o aparelho, o fundo do palco e o link (cada cor tem a sua página na loja)
+const CORES={dourado:{n:'Dourado-claro',c:'#eadfc9',tom:[238,226,204],l:'https://meli.la/2M43kL3'},branco:{n:'Branco-nuvem',c:'#f6f5f2',tom:[222,221,224],l:'https://meli.la/25aS1x7'},azul:{n:'Azul-céu',c:'#cfdfea',tom:[203,219,231],l:'https://meli.la/1nRykmB'}};
+const raiz=document.documentElement;let tom=CORES.dourado.tom,repinta=()=>{};
+{
+ const cx=document.querySelector('.cores');
+ for(const k in CORES){const o=CORES[k],b=document.createElement('button');b.type='button';b.title=o.n.split(':')[0];b.setAttribute('aria-label',b.title);b.setAttribute('aria-pressed',k==='dourado');b.style.setProperty('--c',o.c);
+  b.onclick=()=>{FONES.forEach(f=>f.cor(k));document.querySelector('.parada').src=`arquivos/tras-${k}.webp`;tom=o.tom;cx.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));$('corNome').textContent=o.n;
+   document.querySelectorAll('a.comprar').forEach(a=>a.href=o.l);document.querySelectorAll('[data-link]').forEach(x=>{x.dataset.link=o.l;x.textContent='Copiar link';x.nextElementSibling.textContent=''});repinta()};
+  cx.insertBefore(b,$('corNome'))}
+ addEventListener('load',()=>setTimeout(()=>{for(const k in CORES)for(const l of['tras','frente'])new Image().src=`arquivos/${l}-${k}.webp`},900));
+}
+
+// topo: gira devagar sozinho e obedece ao dedo
+{
+ const g=$('gira'),f=fone3d(g,1500),larga=matchMedia('(min-width:900px)');
+ if(f){
+ let y=205,alvo=205,toque=false,px=0,solto=0,vis=true,anda=true,antes=0;
+ const quadro=t=>{
+  const dt=Math.min(50,t-antes||16);antes=t;
+  if(!toque&&!calma&&t-solto>1600)alvo+=dt*.0096;
+  y+=(alvo-y)*(1-Math.pow(.88,dt/16.7));
+  // no celular ele fica deitado, para caber grande numa faixa baixa
+  f.pinta({giro:larga.matches?[['x',8],['z',-10],['y',y]]:[['x',16],['z',-68],['y',y]]});
+  if(vis&&(!calma||Math.abs(alvo-y)>.05||toque))requestAnimationFrame(quadro);else anda=false;
+ };
+ requestAnimationFrame(quadro);
+ const acorda=()=>{if(!anda){anda=true;requestAnimationFrame(quadro)}};
+ larga.addEventListener('change',acorda);
+ new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis)acorda()}).observe(g);
+ g.addEventListener('pointerdown',e=>{toque=true;px=e.clientX;g.setPointerCapture(e.pointerId);acorda()});
+ g.addEventListener('pointermove',e=>{if(!toque)return;alvo+=(e.clientX-px)*.6;px=e.clientX;acorda()});
+ const fim=()=>{toque=false;solto=performance.now()};g.addEventListener('pointerup',fim);g.addEventListener('pointercancel',fim);
+ g.addEventListener('keydown',e=>{const d={ArrowLeft:-30,ArrowRight:30}[e.key];if(d){e.preventDefault();alvo+=d;solto=performance.now();acorda()}});
+ }
+}
+
+// palco: cada ponto da rolagem tem uma pose; entre eles, interpola
+const f3=calma?null:fone3d($('palco'),1700);
+if(f3){
+ document.documentElement.classList.add('anima');
+ const rolo=$('rolo'),palco=$('palco'),falas=[...palco.querySelectorAll('.fala')];
+ $('passos').innerHTML=falas.map(()=>'<i></i>').join('');const pts=[...$('passos').children];
+ const larga=matchMedia('(min-width:900px)');
+ // p: rolagem · x,y,z: giro · e: escala · dx,dy: deslocamento em % da tela (celular | computador) · c: fundo · n: tinta
+ const claro=[239,234,236],preto=[14,12,15],esc=[19,17,20],alvo=[255,255,255];
+ const K=[
+  {p:0,x:6,y:28,z:0,e:.9,m:[0,-22],w:[17,0],c:claro,n:esc},
+  {p:.08,x:3,y:86,z:0,e:1,m:[0,-23],w:[17,0],c:claro,n:esc},{p:.19,x:3,y:92,z:0,e:1,m:[0,-23],w:[17,0],c:claro,n:esc},
+  {p:.29,x:22,y:132,z:-14,e:1,m:[0,-23],w:[-17,0],c:0,n:esc},{p:.39,x:18,y:142,z:-12,e:1,m:[0,-23],w:[-17,0],c:0,n:esc},
+  {p:.49,x:0,y:182,z:0,e:1.65,m:[0,2],w:[18,29],c:claro,n:esc},{p:.59,x:-3,y:188,z:0,e:1.72,m:[0,3],w:[18,31],c:claro,n:esc},
+  {p:.69,x:0,y:342,z:0,e:1.02,m:[0,-23],w:[-17,0],c:preto,n:alvo},{p:.79,x:0,y:360,z:0,e:1.02,m:[0,-23],w:[-17,0],c:preto,n:alvo},
+  {p:.89,x:10,y:394,z:8,e:.98,m:[0,-23],w:[17,0],c:claro,n:esc},{p:1,x:8,y:404,z:6,e:.98,m:[0,-23],w:[17,0],c:claro,n:esc}
+ ];
+ const janelas=[[.05,.215],[.255,.415],[.455,.615],[.655,.815],[.855,1.2]];
+ const suave=t=>t*t*(3-2*t),mix=(a,b,t)=>a+(b-a)*t,cor=(a,b,t)=>`rgb(${a.map((v,i)=>Math.round(mix(v,b[i],t))).join(',')})`;
+ let atual=-1,roda=false;
+ const meta=()=>{const r=rolo.getBoundingClientRect();return Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)))};
+ function desenha(p){
+  let i=0;while(i<K.length-2&&p>K[i+1].p)i++;
+  const a=K[i],b=K[i+1],t=suave(Math.min(1,Math.max(0,(p-a.p)/(b.p-a.p)))),k=larga.matches?'w':'m';
+  f3.pinta({giro:[['x',mix(a.x,b.x,t)],['y',mix(a.y,b.y,t)],['z',mix(a.z,b.z,t)]],dx:mix(a[k][0],b[k][0],t)*innerWidth/100,dy:mix(a[k][1],b[k][1],t)*innerHeight/100,e:mix(a.e,b.e,t)});
+  palco.style.setProperty('--fundo',cor(a.c||tom,b.c||tom,t));palco.style.setProperty('--tinta',cor(a.n,b.n,t));
+  falas.forEach((el,j)=>{const[x,y]=janelas[j],o=Math.min(1,Math.max(0,Math.min((p-x)/.03,(y-p)/.03)));el.style.opacity=o;el.style.visibility=o?'visible':'hidden';pts[j].classList.toggle('on',o>.5)});
+ }
+ function passo(){const m=meta();atual=atual<0?m:atual+(m-atual)*.16;if(Math.abs(m-atual)<.0004)atual=m;desenha(atual);if(atual!==m)requestAnimationFrame(passo);else roda=false}
+ repinta=()=>desenha(atual<0?meta():atual);
+ const chama=()=>{if(!roda){roda=true;requestAnimationFrame(passo)}};
+ addEventListener('scroll',chama,{passive:true});addEventListener('resize',chama);chama();
+}
+
+// eSIM: o que a Apple lista para o Brasil (support.apple.com/pt-br/101569, 31/12/2026)
+{
+ const pelo='Se o seu iPhone atual é compatível, o novo puxa o número dele, sem ligar para a operadora.';
+ const O={Claro:['Claro: funciona com eSIM',pelo+' Também dá para ativar por QR code ou aplicativo.'],TIM:['TIM: funciona com eSIM',pelo+' A operadora também pode ativar para você, ou por QR code e aplicativo.'],Vivo:['Vivo: funciona com eSIM',pelo+' A operadora também pode ativar para você, ou por QR code e aplicativo.'],Algar:['Algar: funciona com eSIM','A ativação é por QR code ou aplicativo da operadora. A transferência direta de um iPhone para outro não aparece na lista.'],Outra:['Pergunte antes de comprar','Só Claro, TIM, Vivo e Algar aparecem na lista da Apple para o Brasil. Pergunte à sua operadora se ela tem eSIM para iPhone.']};
+ const ops=$('ops'),r=$('resp');
+ for(const n in O){const b=document.createElement('button');b.type='button';b.textContent=n;b.setAttribute('aria-pressed','false');b.onclick=()=>{[...ops.children].forEach(x=>x.setAttribute('aria-pressed',x===b));r.children[0].textContent=O[n][0];r.children[1].textContent=O[n][1]};ops.append(b)}
+}
+
+document.querySelectorAll('.naoabriu button').forEach(b=>b.addEventListener('click',async()=>{
+ const l=b.dataset.link;let ok=false;
+ try{await navigator.clipboard.writeText(l);ok=true}catch{
+  const x=document.createElement('textarea');x.value=l;x.readOnly=true;x.style.cssText='position:fixed;top:0;opacity:0';document.body.append(x);x.select();x.setSelectionRange(0,l.length);
+  try{ok=document.execCommand('copy')}catch{}x.remove()}
+ b.textContent=ok?'Link copiado':'Segure o link para copiar';b.nextElementSibling.textContent=l;
+}));
+const barra=$('barra');
+new IntersectionObserver(e=>barra.classList.toggle('ver',!e[0].isIntersecting&&e[0].boundingClientRect.top<0)).observe($('cta'));
+}</script>
+
+<aside class="mg-convite" id="mgConvite" hidden aria-label="Convite para o grupo">
+<button type="button" class="mg-x" aria-label="Fechar">×</button>
+<b id="mgTit"></b><span id="mgTxt"></span>
+<a class="zap mg-zap" href="https://chat.whatsapp.com/H1UFxVSsWbrKOZkPI8MlxR" target="_blank" rel="noopener">Entrar no grupo grátis</a></aside>
+<style>.mg-convite{position:fixed;left:12px;right:12px;bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:20;max-width:420px;margin:0 auto;background:#fff;color:#16181a;border-radius:18px;padding:18px 18px 16px;box-shadow:0 14px 44px rgba(0,0,0,.35);display:grid;gap:6px;font-size:16px;line-height:1.4}
+.mg-convite[hidden]{display:none}.mg-convite b{font-size:19px;line-height:1.2;padding-right:36px}.mg-x{position:absolute;top:4px;right:4px;width:44px;height:44px;border:0;background:none;font-size:26px;color:#5b6165;cursor:pointer}
+.mg-zap{display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:8px;border-radius:99px;background:#0b7a43;color:#fff;font-weight:700;text-decoration:none}.ck-aberto .mg-convite{display:none}</style>
+<script>(function(){
+var P={"slug":"iphone-air","nome":"iPhone Air 256 GB","preco":5699.05,"tit":"Quer comparar com outro iPhone?","txt":"No grupo iPhone e Apple eu mando oferta com preço conferido. É grátis e só eu posto.","titV":"Vai pensar mais um pouco?","txtV":"Entre no grupo iPhone e Apple: eu mando ofertas com preço conferido, e você decide com calma."};
+var K='miguxo-convite-'+P.slug,foi=false,visto=false,cx=document.getElementById('mgConvite'),vc=false;
+function sess(k,v){try{if(v===undefined)return sessionStorage.getItem(k);sessionStorage.setItem(k,v)}catch(e){return null}}
+function ev(n){if(window.fbq)fbq('track',n,{content_name:P.nome,content_ids:[P.slug],content_type:'product',value:P.preco,currency:'BRL'})}
+function vis(){if(!vc&&window.fbq){vc=true;ev('ViewContent')}}
+foi=sess(K+'-loja')==='1';visto=sess(K)==='1';
+setTimeout(vis,0);
+document.addEventListener('click',function(e){
+ if(e.target.closest('[data-ck]'))setTimeout(vis,50);
+ if(e.target.closest('a.comprar')){foi=true;sess(K+'-loja','1');ev('InitiateCheckout')}
+ if(e.target.closest('a.direct'))ev('Contact');
+ if(e.target.closest('a.zap')){cx.hidden=true;visto=true;sess(K,'1')}
+ if(e.target.closest('.mg-x'))cx.hidden=true;
+});
+function convida(volta){if(visto)return;visto=true;sess(K,'1');document.getElementById('mgTit').textContent=volta?P.titV:P.tit;document.getElementById('mgTxt').textContent=volta?P.txtV:P.txt;cx.hidden=false}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible'&&foi)setTimeout(function(){convida(true)},600)});
+window.addEventListener('pageshow',function(){if(foi)setTimeout(function(){convida(true)},600)});
+var t0=Date.now(),fundo=0;
+addEventListener('scroll',function(){fundo=Math.max(fundo,(scrollY+innerHeight)/document.documentElement.scrollHeight)},{passive:true});
+setInterval(function(){if(!visto&&!foi&&document.visibilityState==='visible'&&Date.now()-t0>40000&&fundo>.6)convida(false)},2000);
+})();</script>
+<dialog class="mg-aj" id="mgAj" aria-labelledby="mgAjT"><button type="button" class="mg-x" aria-label="Fechar">×</button>
+<h2 id="mgAjT">Me ajuda a escolher</h2>
+<fieldset><legend>Qual celular você usa hoje?</legend><div><label><input type="radio" name="mgq0" value="iPhone"><span>iPhone</span></label><label><input type="radio" name="mgq0" value="Android"><span>Android</span></label></div></fieldset><fieldset><legend>Sua operadora tem eSIM?</legend><div><label><input type="radio" name="mgq1" value="Tem"><span>Tem</span></label><label><input type="radio" name="mgq1" value="Não sei"><span>Não sei</span></label><label><input type="radio" name="mgq1" value="Prefiro chip físico"><span>Prefiro chip físico</span></label></div></fieldset><fieldset><legend>O que mais pesa?</legend><div><label><input type="radio" name="mgq2" value="Câmera"><span>Câmera</span></label><label><input type="radio" name="mgq2" value="Bateria"><span>Bateria</span></label><label><input type="radio" name="mgq2" value="Leveza"><span>Leveza</span></label><label><input type="radio" name="mgq2" value="Preço"><span>Preço</span></label></div></fieldset>
+<a class="direct mg-ir" href="https://ig.me/m/miguxooferta" target="_blank" rel="noopener">Copiar e abrir o Direct</a>
+<p>A mensagem vai copiada: cole na conversa. Quem responde é o Miguxo, que ganha comissão se você comprar pelo link.</p></dialog>
+<style>.mg-aj{border:0;border-radius:20px;padding:24px 20px;width:min(440px,calc(100vw - 24px));max-height:88vh;overflow:auto;background:#fff;color:#16181a;font-size:16px;line-height:1.4}.mg-aj::backdrop{background:rgba(0,0,0,.55)}
+.mg-aj h2{font-size:24px;line-height:1.15;margin:0 40px 14px 0;color:inherit}.mg-aj fieldset{border:0;padding:0;margin:0 0 16px}.mg-aj legend{font-weight:700;padding:0;margin-bottom:8px}.mg-aj fieldset div{display:flex;flex-wrap:wrap;gap:8px}
+.mg-aj label{position:relative;cursor:pointer}.mg-aj input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}.mg-aj label span{display:flex;align-items:center;min-height:44px;padding:6px 14px;border:1.5px solid #8b9298;border-radius:99px}.mg-aj input:checked+span{background:#16181a;border-color:#16181a;color:#fff}.mg-aj input:focus-visible+span{outline:3px solid #1550d0;outline-offset:2px}
+.mg-aj .mg-ir{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:12px;background:#16181a;color:#fff;font-weight:700;text-decoration:none;margin:4px 0 10px}.mg-aj p{font-size:14px;color:#4b5257;margin:0}
+.mg-abre{background:none;border:0;padding:0 4px;min-height:44px;font:inherit;font-weight:600;color:inherit;text-decoration:underline;text-underline-offset:4px;cursor:pointer;justify-self:start}</style>
+<script>(function(){
+var A=document.getElementById('mgAj'),N="iPhone Air 256 GB",ir=A.querySelector('.mg-ir');
+if(!A.showModal)return;
+function abre(e){e.preventDefault();e.stopPropagation();A.showModal()}
+function botao(){var b=document.createElement('button');b.type='button';b.className='mg-abre';b.textContent='Me ajuda a escolher';b.addEventListener('click',abre);return b}
+var c=document.getElementById('cta');if(c)c.insertAdjacentElement('afterend',botao());
+[].forEach.call(document.querySelectorAll('a.direct'),function(a){if(!A.contains(a))a.replaceWith(botao())});
+A.querySelector('.mg-x').addEventListener('click',function(){A.close()});
+A.addEventListener('click',function(e){if(e.target===A)A.close()});
+function msg(){var r=[].map.call(A.querySelectorAll('fieldset'),function(f){var i=f.querySelector('input:checked');return i?f.querySelector('legend').textContent+' '+i.value:null}).filter(Boolean);return 'Oi, Miguxo! Me ajuda a escolher? Vi a página: '+N+'.'+(r.length?'\n'+r.join('\n'):'')}
+ir.addEventListener('click',function(){var t=msg();function velho(){var x=document.createElement('textarea');x.value=t;A.appendChild(x);x.select();try{document.execCommand('copy')}catch(e){}x.remove()}
+ if(navigator.clipboard)navigator.clipboard.writeText(t).catch(velho);else velho()});
+})();</script><div id="ck" class="ck" hidden role="dialog" aria-label="Cookies"><div class="cx"><p>🍪 Posso usar cookies da Meta para saber se o anúncio funcionou? Não pego seu nome nem telefone. <a href="../../privacidade.html#cookies">Saiba mais</a></p><div class="bt"><button type="button" data-ck="nao">Não, obrigado</button><button type="button" data-ck="sim" class="sim">Aceitar</button></div></div></div>
+<style>/* 23/12/2026: aviso no centro (antes ficava no rodapé e as pessoas passavam direto: 8 cliques do anúncio, 0 registros).
+Os dois botões têm o mesmo tamanho e peso: a escolha continua livre (LGPD), só fica visível.
+25/12/2026: no centro ele bloqueava o "Entrar no grupo". Agora é uma faixa grande embaixo, sem escurecer a tela; o botão
+fixo do rodapé só aparece depois da resposta, e o botão principal fica livre. */
+.ck{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;justify-content:center;padding:0 10px 10px;pointer-events:none}.ck[hidden]{display:none}.ck>.cx{pointer-events:auto}.ck-aberto .fixo{display:none}
+.ck>.cx{max-width:420px;width:100%;background:#1B1040;color:#fff;border-radius:18px;padding:11px 14px 12px;box-shadow:0 6px 30px rgba(0,0,0,.4);font-size:.86rem;line-height:1.35;text-align:center}
+.ck p{margin:0 0 9px}.ck a{color:#C6F43B}.ck .bt{display:flex;gap:10px}.ck button{flex:1;border-radius:99px;padding:9px 10px;font-weight:800;font-family:inherit;font-size:1rem;cursor:pointer;background:#fff;color:#1B1040;border:2px solid #fff}.ck button.sim{background:#C6F43B;border-color:#C6F43B}</style>
+<script>(function(){var K='miguxo-cookies',G='iphone',ok=false,ck=document.getElementById('ck');
+function liga(){if(ok)return;ok=true;!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2124993741534905');fbq('track','PageView');}
+var v=null;try{v=localStorage.getItem(K)}catch(e){}
+if(v==='sim')liga();else if(v!=='nao'){ck.hidden=false;document.body.classList.add('ck-aberto');}
+ck.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var s=b.getAttribute('data-ck');try{localStorage.setItem(K,s)}catch(e){}ck.hidden=true;document.body.classList.remove('ck-aberto');if(s==='sim')liga();});
+document.addEventListener('click',function(e){var a=e.target.closest('a.zap,a.grupo');if(!a||!ok||!window.fbq)return;fbq('track','Lead',{content_name:G||a.getAttribute('data-g')||'grupos',content_category:'grupo_whatsapp'});},true);})();</script>
+</body>
+</html>
